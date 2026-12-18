@@ -352,7 +352,7 @@
           "id": "remote-connection",
           "title": "Barındırılan uygulamadan güvenli bağlantı",
           "state": "now",
-          "summary": "Yerel bağlantı geçti. Aynı akışın korumalı önizleme üzerinden doğrulanması sırada.",
+          "summary": "Önizlemeden şifreli bağlantı doğrulandı. Veritabanı oturumu için sağlayıcı teyidi bekleniyor.",
           "technicalTitle": "Preview → PostgreSQL · Bağlantı kabulü"
         },
         {
@@ -488,7 +488,7 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "now",
-          "summary": "Korumalı önizleme hazır. Tarayıcıdan uçtan uca kayıt kabulü bekleniyor.",
+          "summary": "Korumalı önizleme hazır. İlk kayıt ve yeniden girişin uçtan uca kabulü, veritabanı bağlantısı doğrulandıktan sonra yapılacak.",
           "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
         },
         {
@@ -553,10 +553,10 @@
       "category": "release",
       "state": "now",
       "title": "Korumalı önizleme ve bağlantı kabulü",
-      "summary": "Korumalı önizleme hazır. Uygulamanın bu ortamdan veri yazıp tekrar okuyabildiği henüz kanıtlanmadı.",
+      "summary": "Korumalı önizleme hazır ve şifreli bağlantı doğrulandı. Veritabanı oturumu ve kullanıcı akışı henüz kabul edilmedi.",
       "change": "Önizleme ile ortak test ortamını ayrı tuttuk. Derlemenin hazır olmasını, çalışan kullanıcı akışı olarak saymıyoruz.",
-      "proof": "Önizleme açılıyor; bağlantı ve tarayıcı akışı henüz geçmedi.",
-      "next": "Ayrı ortamda ilk kayıt → yeniden giriş → özel kaydın korunması."
+      "proof": "Şifreli bağlantı geçti; veri yazma, yeniden giriş ve gizlilik bu ortamda henüz doğrulanmadı.",
+      "next": "Sağlayıcı teyidi → veritabanı oturumu → ayrı ortamda ilk kayıt ve yeniden giriş."
     },
     {
       "date": "2026-12-18",
