@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "NWODA",
+    "wordmark": "nwoda.",
+    "title": "Korumalı önizleme hazırlığı",
+    "scope": "Rawmint App Tracker",
+    "lang": "tr",
+    "domain": "progress.nwoda.com"
+  },
+  "updated": "2026-12-18",
+  "categories": [
+    {
+      "id": "urun",
+      "title": "Ürün",
+      "items": [
+        {
+          "id": "product-purpose",
+          "title": "Ürün yönü",
+          "state": "done",
+          "summary": "Zihin portresi ve ortak düşünceler etrafında keşif."
+        },
+        {
+          "id": "pilot-scope",
+          "title": "Pilot kapsamı",
+          "state": "done",
+          "summary": "İlk portre, gizlilik ve diller arası keşif hedefe alındı."
+        },
+        {
+          "id": "privacy-behavior",
+          "title": "Görünürlük kuralları",
+          "state": "done",
+          "summary": "Yeni üye düşünceleri özel başlar; paylaşım ayrı bir seçimdir."
+        },
+        {
+          "id": "tags-slot",
+          "title": "Tags’in ilk sürümdeki yeri",
+          "state": "done",
+          "summary": "Sekme korunacak; kartlar sonraya bırakıldı."
+        },
+        {
+          "id": "invite-pilot",
+          "title": "Davetli pilot",
+          "state": "next",
+          "summary": "Pilot sürümü yalnız kabul tamamlandıktan sonra davetlilerle paylaşılacak."
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "items": [
+        {
+          "id": "visual-reference",
+          "title": "Görsel referans",
+          "state": "done",
+          "summary": "Zihin portresinin tasarım tabanı seçildi."
+        },
+        {
+          "id": "private-form",
+          "title": "İlk düşünce formu",
+          "state": "done",
+          "summary": "Özel başlangıç ve bilinçli görünürlük seçimi yerelde doğrulandı."
+        },
+        {
+          "id": "save-skip",
+          "title": "Kaydet ve atla",
+          "state": "done",
+          "summary": "Mobil ve masaüstü genişliklerde iki akış birlikte denendi."
+        },
+        {
+          "id": "empty-state",
+          "title": "Boş My Space",
+          "state": "done",
+          "summary": "Atlayan kullanıcı boş alana dönüyor; örnek portre kendi verisi gibi gösterilmiyor."
+        },
+        {
+          "id": "timeline-ui",
+          "title": "Etkileşimli portre ve zaman çizgisi",
+          "state": "next",
+          "summary": "Görsel dil, tarih geçişleri ve çalışan verilerle birlikte incelenecek."
+        },
+        {
+          "id": "discover-ui",
+          "title": "Discover dil seçimi",
+          "state": "next",
+          "summary": "Aynı dil ve tüm diller seçenekleri çalışan sonuçlarla doğrulanacak."
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "items": [
+        {
+          "id": "identity",
+          "title": "Düşünce doğrulaması",
+          "state": "done",
+          "summary": "Düşünce sınırı ve dil kuralları ilk kayıt akışına bağlandı."
+        },
+        {
+          "id": "first-save",
+          "title": "İlk portreyi kaydetme",
+          "state": "done",
+          "summary": "İlk portre tek işlem olarak kaydediliyor; ayrı test ortamında doğrulandı."
+        },
+        {
+          "id": "retry",
+          "title": "Bağlantı kesilince yeniden deneme",
+          "state": "done",
+          "summary": "Yerel provada ikinci kayıt oluşmadığı görüldü."
+        },
+        {
+          "id": "read-only",
+          "title": "Salt okunur kurtarma",
+          "state": "done",
+          "summary": "Yerelde üye gerçek portresini görebildi, kaydetme durduruldu."
+        },
+        {
+          "id": "edit-rules",
+          "title": "Normal düzenleme ve ağırlık değişimi",
+          "state": "next",
+          "summary": "İlk kayıt dışındaki günlük düzenleme davranışları birlikte doğrulanacak."
+        },
+        {
+          "id": "cross-language",
+          "title": "Diller arası eşleşme",
+          "state": "next",
+          "summary": "Aynı düşüncenin farklı dillerde ortak sonuç vermesi doğrulanacak."
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "title": "Veritabanı",
+      "items": [
+        {
+          "id": "isolated-db",
+          "title": "Ayrı kabul veritabanı",
+          "state": "done",
+          "summary": "Pilot öncesi çalışmalar için ayrı hedef hazırlandı."
+        },
+        {
+          "id": "schema",
+          "title": "Portre, geçmiş ve kayıt şeması",
+          "state": "done",
+          "summary": "Şema ayrı test veritabanında kuruldu ve doğrulandı."
+        },
+        {
+          "id": "roles",
+          "title": "Özel kayıt erişimi",
+          "state": "done",
+          "summary": "İzinler ve hesaplar arası gizlilik ayrı test ortamında doğrulandı."
+        },
+        {
+          "id": "persistence",
+          "title": "Kalıcı portre ve tek kayıt",
+          "state": "done",
+          "summary": "İlk özel portre yeni oturumda aynı sürümle geri geldi."
+        },
+        {
+          "id": "remote-connection",
+          "title": "Barındırılan uygulamadan güvenli bağlantı",
+          "state": "now",
+          "summary": "Bağlantı yerelden geçti; korumalı önizleme ağı ayrı doğrulanacak."
+        },
+        {
+          "id": "recovery-data",
+          "title": "Geçiş provasında veri bütünlüğü",
+          "state": "next",
+          "summary": "Kurtarma açılıp kapanırken kayıtların ve izinlerin korunması doğrulanacak."
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile/PWA",
+      "items": [
+        {
+          "id": "mobile-sized",
+          "title": "Dar ekran tarayıcı kabulü",
+          "state": "done",
+          "summary": "İlk kayıt senaryoları yerelde mobil genişlikte çalıştırıldı."
+        },
+        {
+          "id": "real-phone",
+          "title": "Gerçek telefon kontrolü",
+          "state": "next",
+          "summary": "Fiziksel cihazda klavye, dokunma ve kayıt deneyimi doğrulanacak."
+        },
+        {
+          "id": "pwa-scope",
+          "title": "PWA kapsamı",
+          "state": "next",
+          "summary": "Telefona kurulumun ve uygulama modunda girişin hangi sürüme ait olduğu netleşecek."
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "Test ve Yayın",
+      "items": [
+        {
+          "id": "regression",
+          "title": "Birleşik yerel regresyon",
+          "state": "done",
+          "summary": "İlk kayıt, yeniden giriş, tekrar deneme ve gizlilik aynı provada geçti."
+        },
+        {
+          "id": "real-auth",
+          "title": "Gerçek kimlik doğrulama provası",
+          "state": "done",
+          "summary": "Ayrı test ortamına iki sentetik hesapla girildi; uygulama ekranı bu provanın dışında."
+        },
+        {
+          "id": "protected-preview",
+          "title": "Korumalı önizleme",
+          "state": "now",
+          "summary": "Çalışan önizleme ve uçtan uca tarayıcı kabulü bekleniyor."
+        },
+        {
+          "id": "rollback",
+          "title": "Geri dönüş provası",
+          "state": "next",
+          "summary": "Salt okunur kurtarma ayrı önizleme adresinde prova edilecek."
+        },
+        {
+          "id": "shared-staging",
+          "title": "Ortak test sürümü",
+          "state": "next",
+          "summary": "Kabul tamamlandığında ortak test sürümüne geçiş değerlendirilecek."
+        },
+        {
+          "id": "pilot-approval",
+          "title": "Pilot yayın onayı",
+          "state": "next",
+          "summary": "İnsan kabulünden sonra davetli erişimi açılacak."
+        }
+      ]
+    }
+  ]
+}
