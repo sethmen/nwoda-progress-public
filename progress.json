@@ -3,7 +3,7 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Korumalı önizleme hazırlığı",
+    "title": "Korumalı önizleme bağlantı kabulü",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com"
@@ -43,6 +43,12 @@
           "title": "Davetli pilot",
           "state": "next",
           "summary": "Pilot sürümü yalnız kabul tamamlandıktan sonra davetlilerle paylaşılacak."
+        }
+      ],
+      "reports": [
+        {
+          "title": "Yeni düşünce: özel başlangıç",
+          "level": "Yerel"
         }
       ]
     },
@@ -86,6 +92,28 @@
           "state": "next",
           "summary": "Aynı dil ve tüm diller seçenekleri çalışan sonuçlarla doğrulanacak."
         }
+      ],
+      "reports": [
+        {
+          "title": "Düzenlemede 180 karakter uyumu",
+          "level": "CI"
+        },
+        {
+          "title": "İlk kayıttan portreye geçiş",
+          "level": "CI"
+        },
+        {
+          "title": "Atla: boş alanın korunması",
+          "level": "CI"
+        },
+        {
+          "title": "Normal kayıtta 180 görünür karakter",
+          "level": "Yerel"
+        },
+        {
+          "title": "İlk özel portre ve Atla birlikte",
+          "level": "Yerel"
+        }
       ]
     },
     {
@@ -128,6 +156,24 @@
           "state": "next",
           "summary": "Aynı düşüncenin farklı dillerde ortak sonuç vermesi doğrulanacak."
         }
+      ],
+      "reports": [
+        {
+          "title": "Ortak düşünce doğrulaması",
+          "level": "CI"
+        },
+        {
+          "title": "İlk portre kayıt akışı",
+          "level": "CI"
+        },
+        {
+          "title": "Atla sonrası ilk düşünce kaydı",
+          "level": "CI"
+        },
+        {
+          "title": "İki süreçte tek kayıt ve tekrar deneme",
+          "level": "Yerel"
+        }
       ]
     },
     {
@@ -162,13 +208,39 @@
           "id": "remote-connection",
           "title": "Barındırılan uygulamadan güvenli bağlantı",
           "state": "now",
-          "summary": "Bağlantı yerelden geçti; korumalı önizleme ağı ayrı doğrulanacak."
+          "summary": "Yerel bağlantı geçti. Aynı akışın korumalı önizleme üzerinden doğrulanması sırada."
         },
         {
           "id": "recovery-data",
           "title": "Geçiş provasında veri bütünlüğü",
           "state": "next",
           "summary": "Kurtarma açılıp kapanırken kayıtların ve izinlerin korunması doğrulanacak."
+        }
+      ],
+      "reports": [
+        {
+          "title": "Şifreli yedek provası",
+          "level": "Yerel"
+        },
+        {
+          "title": "Eski portrelerin doğru okunması",
+          "level": "Yerel"
+        },
+        {
+          "title": "Kabul şemasının kurulum provası",
+          "level": "Yerel"
+        },
+        {
+          "title": "Test ortamlarının ayrılması",
+          "level": "Yerel"
+        },
+        {
+          "title": "Ayrı veritabanında şema ve izinler",
+          "level": "Ayrı test"
+        },
+        {
+          "title": "Ayrı veritabanında kayıt ve gizlilik",
+          "level": "Ayrı test"
         }
       ]
     },
@@ -194,6 +266,16 @@
           "state": "next",
           "summary": "Telefona kurulumun ve uygulama modunda girişin hangi sürüme ait olduğu netleşecek."
         }
+      ],
+      "reports": [
+        {
+          "title": "Dar ekranda özel düşünce ve yüzde kilidi",
+          "level": "Yerel"
+        },
+        {
+          "title": "Dar ve geniş ekranda kayıt tekrarı",
+          "level": "Yerel"
+        }
       ]
     },
     {
@@ -216,7 +298,7 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "now",
-          "summary": "Çalışan önizleme ve uçtan uca tarayıcı kabulü bekleniyor."
+          "summary": "Korumalı önizleme hazır. Tarayıcıdan uçtan uca kayıt kabulü bekleniyor."
         },
         {
           "id": "rollback",
@@ -235,6 +317,24 @@
           "title": "Pilot yayın onayı",
           "state": "next",
           "summary": "İnsan kabulünden sonra davetli erişimi açılacak."
+        }
+      ],
+      "reports": [
+        {
+          "title": "Oturum ve parola yenileme provası",
+          "level": "Yerel"
+        },
+        {
+          "title": "Salt okunur kurtarma provası",
+          "level": "Yerel"
+        },
+        {
+          "title": "Yeni şemada birleşik üye kabulü",
+          "level": "Yerel"
+        },
+        {
+          "title": "Yeni şemada salt okunur kurtarma",
+          "level": "Yerel"
         }
       ]
     }
