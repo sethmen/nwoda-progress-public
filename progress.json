@@ -37,10 +37,39 @@
           "id": "invite-pilot",
           "title": "Davetli pilot",
           "state": "next",
-          "summary": "Pilot sürümü yalnız kabul tamamlandıktan sonra davetlilerle paylaşılacak."
+          "summary": "Pilot sürümü yalnız kabul tamamlandıktan sonra davetlilerle paylaşılacak.",
+          "technicalTitle": "Invited pilot · Davetli erişimi"
         }
       ],
-      "reports": []
+      "reports": [
+        {
+          "title": "Product positioning · Zihin portresi",
+          "technicalTitle": "Product positioning · Zihin portresi",
+          "group": "Ürün tanımı",
+          "date": "2026-12-16",
+          "plain": "NWODA, düşüncelerini kaydedip ortak düşünceler üzerinden insan keşfedebildiğin bir sosyal ağ olarak tanımlandı.",
+          "level": "Karar",
+          "proof": "Bu ürün kararıdır; çalışan bir özellik veya test sonucu değildir."
+        },
+        {
+          "title": "V30 scope · Davetli web pilotu",
+          "technicalTitle": "V30 scope · Davetli web pilotu",
+          "group": "Pilot kapsamı",
+          "date": "2026-12-17",
+          "plain": "İlk portre, gizlilik ve çok dilli keşif pilot hedefi olarak ayrıldı.",
+          "level": "Karar",
+          "proof": "Pilot kapsamı belirlendi; davetli erişimi açılmadı."
+        },
+        {
+          "title": "Navigation scope · Tags sekmesi",
+          "technicalTitle": "Navigation scope · Tags sekmesi",
+          "group": "Pilot kapsamı",
+          "date": "2026-12-17",
+          "plain": "Tags yerini koruyor; kartları ilk sürümde açmıyoruz.",
+          "level": "Karar",
+          "proof": "İlk sürümde sekme kısa bir yakında notu taşıyacak."
+        }
+      ]
     },
     {
       "id": "frontend",
@@ -68,13 +97,15 @@
           "id": "timeline-ui",
           "title": "Etkileşimli portre ve zaman çizgisi",
           "state": "next",
-          "summary": "Görsel dil, tarih geçişleri ve çalışan verilerle birlikte incelenecek."
+          "summary": "Görsel dil, tarih geçişleri ve çalışan verilerle birlikte incelenecek.",
+          "technicalTitle": "Timeline UI · Portre ve zaman çözünürlüğü"
         },
         {
           "id": "discover-ui",
           "title": "Discover dil seçimi",
           "state": "next",
-          "summary": "Aynı dil ve tüm diller seçenekleri çalışan sonuçlarla doğrulanacak."
+          "summary": "Aynı dil ve tüm diller seçenekleri çalışan sonuçlarla doğrulanacak.",
+          "technicalTitle": "Discover UI · Dil filtresi"
         }
       ],
       "reports": [
@@ -82,31 +113,60 @@
           "title": "Düzenlemede 180 karakter uyumu",
           "level": "CI",
           "change": "Düzenleyici ve kayıt doğrulaması aynı 180 görünür karakter sınırına bağlandı.",
-          "proof": "180 karakterlik portre kaydedilip yeniden açıldı ve düzenlendi."
+          "proof": "180 karakterlik portre kaydedilip yeniden açıldı ve düzenlendi.",
+          "group": "Metin ve doğrulama",
+          "technicalTitle": "Grapheme sınırı · Portre düzenleme",
+          "date": "2026-12-16",
+          "plain": "180 görünür karaktere kadar düşünce düzenlenebiliyor."
         },
         {
           "title": "İlk kayıttan portreye geçiş",
           "level": "CI",
           "change": "Başarılı ilk kayıt kullanıcıyı kendi portresine taşıyor.",
-          "proof": "Tarayıcıda Kaydet → My Space → yenileme zincirinde aynı portre geri geldi."
+          "proof": "Tarayıcıda Kaydet → My Space → yenileme zincirinde aynı portre geri geldi.",
+          "group": "Onboarding ve boş durumlar",
+          "technicalTitle": "Save → My Space · Kalıcı ilk portre",
+          "date": "2026-12-16",
+          "plain": "İlk kayıttan sonra kişi kendi portresine ulaşıyor; sayfa yenilense de kayıt kalıyor."
         },
         {
           "title": "Atla: boş alanın korunması",
           "level": "CI",
           "change": "Atla seçimi portre oluşturmadan hatırlanıyor.",
-          "proof": "Yenileme ve temiz oturumdan sonra alan boş kaldı. Atlamayan hesap başlangıç akışında kaldı."
+          "proof": "Yenileme ve temiz oturumdan sonra alan boş kaldı. Atlamayan hesap başlangıç akışında kaldı.",
+          "group": "Onboarding ve boş durumlar",
+          "technicalTitle": "Skip state · Boş portre",
+          "date": "2026-12-16",
+          "plain": "Atlayan kişi döndüğünde boş alanını görüyor, sistem örnek düşünce oluşturmuyor."
         },
         {
           "title": "Normal kayıtta 180 görünür karakter",
           "level": "Yerel",
           "change": "Normal ekleme de ilk kayıtla aynı uzunluk kuralını kullanıyor.",
-          "proof": "180 karakter kabul edildi, 181 reddedildi. Geçerli kayıt geri okundu."
+          "proof": "180 karakter kabul edildi, 181 reddedildi. Geçerli kayıt geri okundu.",
+          "group": "Metin ve doğrulama",
+          "technicalTitle": "Grapheme sınırı · Normal düşünce ekleme",
+          "date": "2026-12-16",
+          "plain": "Normal eklemede 180 karakter kabul ediliyor, 181 karakter kayda dönüşmüyor."
         },
         {
           "title": "İlk özel portre ve Atla birlikte",
           "level": "Yerel",
           "change": "İlk portre ve Atla aynı koşuda iki ayrı hesapta denendi.",
-          "proof": "Biri özel portresini yeniden girişte gördü. Diğeri boş My Space’e döndü."
+          "proof": "Biri özel portresini yeniden girişte gördü. Diğeri boş My Space’e döndü.",
+          "group": "Onboarding ve boş durumlar",
+          "technicalTitle": "Save / Skip · Birleşik tarayıcı testi",
+          "date": "2026-12-17",
+          "plain": "Kaydeden üye portresini, atlayan üye boş alanını yeniden açabiliyor."
+        },
+        {
+          "title": "UI baseline · V30 tasarım referansı",
+          "technicalTitle": "UI baseline · V30 tasarım referansı",
+          "group": "Tasarım referansı",
+          "date": "2026-12-17",
+          "plain": "Arayüz karşılaştırması için ortak bir prototip seçildi.",
+          "level": "Tasarım",
+          "proof": "Tasarım referansı; gerçek uygulama kabulü değil."
         }
       ]
     },
@@ -144,13 +204,39 @@
           "title": "Yeni düşünce: özel başlangıç",
           "level": "Yerel",
           "change": "Yeni düşüncenin görünürlüğü varsayılan olarak Özel.",
-          "proof": "Yeni form ve kayıt sonrası tekrar açılan form Özel geldi. Kullanıcının açık veya çevreye özel seçimi korundu."
+          "proof": "Yeni form ve kayıt sonrası tekrar açılan form Özel geldi. Kullanıcının açık veya çevreye özel seçimi korundu.",
+          "group": "Görünürlük",
+          "technicalTitle": "Private default · Düşünce görünürlüğü",
+          "date": "2026-12-17",
+          "plain": "Yeni düşünce gizli başlıyor. Üye isterse açık veya çevreye özel paylaşabiliyor."
         },
         {
           "title": "Oturum ve parola yenileme provası",
           "level": "Yerel",
           "change": "Parola yenileme ayrı hesap ve ortamda denendi.",
-          "proof": "Yeni parola ile giriş başarılı oldu, eski parola kabul edilmedi. Ortak staging e-posta kabulü değildir."
+          "proof": "Yeni parola ile giriş başarılı oldu, eski parola kabul edilmedi. Ortak staging e-posta kabulü değildir.",
+          "group": "Giriş ve kurtarma",
+          "technicalTitle": "Auth · Parola yenileme",
+          "date": "2026-12-17",
+          "plain": "Ayrı ortamda yeni parola çalıştı, eski parola kabul edilmedi."
+        },
+        {
+          "title": "Supabase Auth · İki sentetik hesap",
+          "technicalTitle": "Supabase Auth · İki sentetik hesap",
+          "group": "Giriş ve kurtarma",
+          "date": "2026-12-18",
+          "plain": "İki test hesabı ayrı ortamda oturum açtı; bu deney gerçek kullanıcıları etkilemedi.",
+          "level": "Ayrı test",
+          "proof": "Yerel sunucu üzerinden ayrı Auth ve veritabanı doğrulandı; ürün önizlemesi kapsam dışı."
+        },
+        {
+          "title": "Access isolation · Hesaplar arası özel kayıt",
+          "technicalTitle": "Access isolation · Hesaplar arası özel kayıt",
+          "group": "Görünürlük",
+          "date": "2026-12-18",
+          "plain": "Bir üyenin gizli portresi başka bir hesaba görünmedi.",
+          "level": "Ayrı test",
+          "proof": "Portre sahibinin okuyabildiği veriyi ikinci test hesabı okuyamadı."
         }
       ]
     },
@@ -186,13 +272,15 @@
           "id": "edit-rules",
           "title": "Normal düzenleme ve ağırlık değişimi",
           "state": "next",
-          "summary": "İlk kayıt dışındaki günlük düzenleme davranışları birlikte doğrulanacak."
+          "summary": "İlk kayıt dışındaki günlük düzenleme davranışları birlikte doğrulanacak.",
+          "technicalTitle": "Portrait updates · Kilitler ve ağırlıklar"
         },
         {
           "id": "cross-language",
           "title": "Diller arası eşleşme",
           "state": "next",
-          "summary": "Aynı düşüncenin farklı dillerde ortak sonuç vermesi doğrulanacak."
+          "summary": "Aynı düşüncenin farklı dillerde ortak sonuç vermesi doğrulanacak.",
+          "technicalTitle": "Multilingual matching · Diller arası eşdeğerlik"
         }
       ],
       "reports": [
@@ -200,25 +288,41 @@
           "title": "Ortak düşünce doğrulaması",
           "level": "CI",
           "change": "Yazılan düşünceyi doğrulama kuralları ortaklaştırıldı.",
-          "proof": "Türkçe harf örneklerinde eşleşmesi gereken ve ayrı kalması gereken ifadeler test edildi. Diller arası anlam eşleşmesi bu kontrolün dışında."
+          "proof": "Türkçe harf örneklerinde eşleşmesi gereken ve ayrı kalması gereken ifadeler test edildi. Diller arası anlam eşleşmesi bu kontrolün dışında.",
+          "group": "İş kuralları",
+          "technicalTitle": "Locale-aware thought validation",
+          "date": "2026-12-16",
+          "plain": "Türkçe harfleri doğru eşleyip anlamı farklı yazımları ayrı tutuyoruz."
         },
         {
           "title": "İlk portre kayıt akışı",
           "level": "CI",
           "change": "İlk özel portre sunucuda tek işlem olarak kaydoluyor.",
-          "proof": "Tarayıcı ve ayrı test veritabanı aynı kayıt sonucunu verdi."
+          "proof": "Tarayıcı ve ayrı test veritabanı aynı kayıt sonucunu verdi.",
+          "group": "Kayıt ve tekrar deneme",
+          "technicalTitle": "Atomic first-save · İlk portre işlemi",
+          "date": "2026-12-16",
+          "plain": "İlk portre ya bütünüyle kaydoluyor ya da hiç kaydolmuyor."
         },
         {
           "title": "Atla sonrası ilk düşünce kaydı",
           "level": "CI",
           "change": "Atlayan üye sonradan ilk düşüncesini ekleyebiliyor.",
-          "proof": "İlk düşünce %100 olarak kaydedildi ve temiz oturumdan sonra geri okundu."
+          "proof": "İlk düşünce %100 olarak kaydedildi ve temiz oturumdan sonra geri okundu.",
+          "group": "İş kuralları",
+          "technicalTitle": "Onboarding sonrası ilk kayıt · %100 ağırlık",
+          "date": "2026-12-16",
+          "plain": "Başlangıcı atlayan biri sonradan ilk düşüncesini ekleyince ağırlığı %100 oluyor."
         },
         {
           "title": "İki süreçte tek kayıt ve tekrar deneme",
           "level": "Yerel",
           "change": "Bağlantı koparsa aynı işlem başka bir uygulama sürecinden devam edebiliyor.",
-          "proof": "İlk yazım tamamlandıktan sonra yanıt kesildi. Tekrar denemede aynı sonuç döndü ve ikinci kayıt oluşmadı."
+          "proof": "İlk yazım tamamlandıktan sonra yanıt kesildi. Tekrar denemede aynı sonuç döndü ve ikinci kayıt oluşmadı.",
+          "group": "Kayıt ve tekrar deneme",
+          "technicalTitle": "Idempotency · İki süreçte tekrar deneme",
+          "date": "2026-12-17",
+          "plain": "Bağlantı kopup kullanıcı tekrar denediğinde ikinci portre oluşmuyor."
         }
       ]
     },
@@ -248,13 +352,15 @@
           "id": "remote-connection",
           "title": "Barındırılan uygulamadan güvenli bağlantı",
           "state": "now",
-          "summary": "Yerel bağlantı geçti. Aynı akışın korumalı önizleme üzerinden doğrulanması sırada."
+          "summary": "Yerel bağlantı geçti. Aynı akışın korumalı önizleme üzerinden doğrulanması sırada.",
+          "technicalTitle": "Preview → PostgreSQL · Bağlantı kabulü"
         },
         {
           "id": "recovery-data",
           "title": "Geçiş provasında veri bütünlüğü",
           "state": "next",
-          "summary": "Kurtarma açılıp kapanırken kayıtların ve izinlerin korunması doğrulanacak."
+          "summary": "Kurtarma açılıp kapanırken kayıtların ve izinlerin korunması doğrulanacak.",
+          "technicalTitle": "Recovery integrity · Geçişte veri tutarlılığı"
         }
       ],
       "reports": [
@@ -262,37 +368,61 @@
           "title": "Şifreli yedek provası",
           "level": "Yerel",
           "change": "Yedek, kaynak ortamdan ayrı bir hedefte geri yüklendi.",
-          "proof": "Sentetik kayıtlarla şifreli yedeğin okunabildiği doğrulandı. Gerçek veri geri dönüşü bu provanın dışında."
+          "proof": "Sentetik kayıtlarla şifreli yedeğin okunabildiği doğrulandı. Gerçek veri geri dönüşü bu provanın dışında.",
+          "group": "Yedek ve kurtarma",
+          "technicalTitle": "Encrypted backup · Sentetik geri yükleme",
+          "date": "2026-12-17",
+          "plain": "Şifreli yedek ayrı ortamda açıldı; gerçek veri geri yüklenmiş sayılmadı."
         },
         {
           "title": "Eski portrelerin doğru okunması",
           "level": "Yerel",
           "change": "Eski portre biçimi, geçerli güncel portrenin okunmasını engellemiyor.",
-          "proof": "Mobil ve masaüstü genişliğinde aynı güncel portre gösterildi; kaynak kayıtlar değişmedi."
+          "proof": "Mobil ve masaüstü genişliğinde aynı güncel portre gösterildi; kaynak kayıtlar değişmedi.",
+          "group": "Şema ve geçmiş",
+          "technicalTitle": "Backward-compatible reads · Eski portreler",
+          "date": "2026-12-17",
+          "plain": "Eski biçimdeki veriler, kullanıcının güncel portresinin açılmasını engellemiyor."
         },
         {
           "title": "Kabul şemasının kurulum provası",
           "level": "Yerel",
           "change": "Yeni kabul şeması sıfırdan kurulabilir hâle getirildi.",
-          "proof": "Boş izole ortamda kurulum, tablo yapısı ve erişim sınırları kontrol edildi."
+          "proof": "Boş izole ortamda kurulum, tablo yapısı ve erişim sınırları kontrol edildi.",
+          "group": "Şema ve geçmiş",
+          "technicalTitle": "Schema migration · Temiz kurulum provası",
+          "date": "2026-12-17",
+          "plain": "Sıfırdan kurulan test veritabanında uygulamanın beklediği kayıt yapısı doğrulandı."
         },
         {
           "title": "Test ortamlarının ayrılması",
           "level": "Yerel",
           "change": "Yazılabilir aday ile salt okunur aday ayrı test hedefine sabitlendi.",
-          "proof": "Yerel kontrollerde yanlış hedef kabul edilmedi. Bu, barındırılan bağlantı kanıtı değildi."
+          "proof": "Yerel kontrollerde yanlış hedef kabul edilmedi. Bu, barındırılan bağlantı kanıtı değildi.",
+          "group": "Ortam ve kalıcılık",
+          "technicalTitle": "Environment pinning · Ayrı test hedefi",
+          "date": "2026-12-18",
+          "plain": "Test sürümü yanlış veritabanını kullanmıyor; gerçek bağlantı ayrı sınandı."
         },
         {
           "title": "Ayrı veritabanında şema ve izinler",
           "level": "Ayrı test",
           "change": "Ayrı test veritabanında şema kuruldu; erişim kuralları kontrol edildi.",
-          "proof": "Uygulama için gerekli dar erişim ile anonim ve üye erişimleri ayrı karşılaştırıldı."
+          "proof": "Uygulama için gerekli dar erişim ile anonim ve üye erişimleri ayrı karşılaştırıldı.",
+          "group": "Ortam ve kalıcılık",
+          "technicalTitle": "Migration parity · Ayrı veritabanı kabulü",
+          "date": "2026-12-18",
+          "plain": "Yeni şema ayrı test veritabanına kuruldu ve erişim ayarları karşılaştırıldı."
         },
         {
           "title": "Ayrı veritabanında kayıt ve gizlilik",
           "level": "Ayrı test",
           "change": "Yerelde çalışan uygulama ayrı test veritabanında gerçek bir özel portre yazdı.",
-          "proof": "Kayıt yeniden girişte korundu; diğer test hesabına gösterilmedi. Korunan bağlantının önizlemeden geçmesi ayrıca bekleniyor."
+          "proof": "Kayıt yeniden girişte korundu; diğer test hesabına gösterilmedi. Korunan bağlantının önizlemeden geçmesi ayrıca bekleniyor.",
+          "group": "Ortam ve kalıcılık",
+          "technicalTitle": "Durability · Ayrı veritabanında kalıcı portre",
+          "date": "2026-12-18",
+          "plain": "Yerel çalışan uygulamayla kaydedilen özel portre, yeniden girişte geri geldi."
         }
       ]
     },
@@ -310,13 +440,15 @@
           "id": "real-phone",
           "title": "Gerçek telefon kontrolü",
           "state": "next",
-          "summary": "Fiziksel cihazda klavye, dokunma ve kayıt deneyimi doğrulanacak."
+          "summary": "Fiziksel cihazda klavye, dokunma ve kayıt deneyimi doğrulanacak.",
+          "technicalTitle": "Device acceptance · Fiziksel telefon"
         },
         {
           "id": "pwa-scope",
           "title": "PWA kapsamı",
           "state": "next",
-          "summary": "Telefona kurulumun ve uygulama modunda girişin hangi sürüme ait olduğu netleşecek."
+          "summary": "Telefona kurulumun ve uygulama modunda girişin hangi sürüme ait olduğu netleşecek.",
+          "technicalTitle": "PWA acceptance · Kurulum ve oturum"
         }
       ],
       "reports": [
@@ -324,13 +456,21 @@
           "title": "Dar ekranda özel düşünce ve yüzde kilidi",
           "level": "Yerel",
           "change": "Dar ekranda 180 karakterli özel düşünce ve %55 kilit korundu.",
-          "proof": "Yeniden girişte düşünce eksiksiz geldi; Atla hesabı boş kaldı. Bu fiziksel telefon testi değildi."
+          "proof": "Yeniden girişte düşünce eksiksiz geldi; Atla hesabı boş kaldı. Bu fiziksel telefon testi değildi.",
+          "group": "Duyarlı tarayıcı kabulü",
+          "technicalTitle": "Responsive regression · Özel düşünce ve yüzde kilidi",
+          "date": "2026-12-17",
+          "plain": "Dar ekranda uzun düşünce ve kilitli ağırlık kaybolmadı. Bu telefon cihaz testi değil."
         },
         {
           "title": "Dar ve geniş ekranda kayıt tekrarı",
           "level": "Yerel",
           "change": "390 ve 1440 pikselde kayıp yanıt ve tekrar deneme işlendi.",
-          "proof": "İki genişlik bağımsız temiz başlangıçtan çalıştı; ilk kayıt tek kaldı."
+          "proof": "İki genişlik bağımsız temiz başlangıçtan çalıştı; ilk kayıt tek kaldı.",
+          "group": "Duyarlı tarayıcı kabulü",
+          "technicalTitle": "Responsive retry test · 390 ve 1440 px",
+          "date": "2026-12-17",
+          "plain": "Dar ve geniş tarayıcı pencerelerinde tekrar denemek ikinci kayıt oluşturmadı."
         }
       ]
     },
@@ -348,25 +488,29 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "now",
-          "summary": "Korumalı önizleme hazır. Tarayıcıdan uçtan uca kayıt kabulü bekleniyor."
+          "summary": "Korumalı önizleme hazır. Tarayıcıdan uçtan uca kayıt kabulü bekleniyor.",
+          "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
         },
         {
           "id": "rollback",
           "title": "Geri dönüş provası",
           "state": "next",
-          "summary": "Salt okunur kurtarma ayrı önizleme adresinde prova edilecek."
+          "summary": "Salt okunur kurtarma ayrı önizleme adresinde prova edilecek.",
+          "technicalTitle": "Rollback rehearsal · Geri dönüş provası"
         },
         {
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "next",
-          "summary": "Kabul tamamlandığında ortak test sürümüne geçiş değerlendirilecek."
+          "summary": "Kabul tamamlandığında ortak test sürümüne geçiş değerlendirilecek.",
+          "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
           "id": "pilot-approval",
           "title": "Pilot yayın onayı",
           "state": "next",
-          "summary": "İnsan kabulünden sonra davetli erişimi açılacak."
+          "summary": "İnsan kabulünden sonra davetli erişimi açılacak.",
+          "technicalTitle": "Release gate · Pilot yayın kararı"
         }
       ],
       "reports": [
@@ -374,19 +518,31 @@
           "title": "Salt okunur kurtarma provası",
           "level": "Yerel",
           "change": "Kurtarma sürümü gerçek portreyi gösteriyor fakat yazmıyor.",
-          "proof": "Önceden açık kalmış düzenleyicinin kaydı reddedildi; yanlış başarı mesajı ve otomatik kayıt oluşmadı."
+          "proof": "Önceden açık kalmış düzenleyicinin kaydı reddedildi; yanlış başarı mesajı ve otomatik kayıt oluşmadı.",
+          "group": "Geri dönüş",
+          "technicalTitle": "Read-only fallback · Açık sekmede yazma reddi",
+          "date": "2026-12-17",
+          "plain": "Eski sekmede yazma reddedildi; ekran yanlışlıkla kaydedildi demedi."
         },
         {
           "title": "Yeni şemada birleşik üye kabulü",
           "level": "Yerel",
           "change": "İlk kayıt, Atla, gizlilik ve tekrar deneme yeni şemada birleştirildi.",
-          "proof": "Mobil ve masaüstü koşularında kalıcı sayımlar ve yeniden giriş sonucu tutarlı kaldı."
+          "proof": "Mobil ve masaüstü koşularında kalıcı sayımlar ve yeniden giriş sonucu tutarlı kaldı.",
+          "group": "Birleşik kabul",
+          "technicalTitle": "Browser E2E · Yeni şemada üye akışı",
+          "date": "2026-12-17",
+          "plain": "Kayıt, Atla, yeniden giriş ve gizlilik yeni şemada birlikte çalıştı."
         },
         {
           "title": "Yeni şemada salt okunur kurtarma",
           "level": "Yerel",
           "change": "Yeni şemayla salt okunur aday tekrar karşılaştırıldı.",
-          "proof": "Eski düzenleyicinin kaydı iki genişlikte reddedildi; okunan portre ve veri değişmedi."
+          "proof": "Eski düzenleyicinin kaydı iki genişlikte reddedildi; okunan portre ve veri değişmedi.",
+          "group": "Geri dönüş",
+          "technicalTitle": "Recovery regression · Yeni şemada salt okunur mod",
+          "date": "2026-12-18",
+          "plain": "Yeni şemadaki kurtarma sürümü portreyi okuyabildi; veriye yazmadı."
         }
       ]
     }
