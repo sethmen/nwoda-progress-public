@@ -6,7 +6,8 @@
     "title": "Korumalı önizleme bağlantı kabulü",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
-    "domain": "progress.nwoda.com"
+    "domain": "progress.nwoda.com",
+    "startedAt": "2026-12-06T16:57:01.355Z"
   },
   "updated": "2026-12-18",
   "categories": [
@@ -460,6 +461,39 @@
       "change": "Görünür karakter sayımı ve Türkçe harf eşleştirmesi ayrı test edildi.",
       "proof": "180 karakter saklandı ve geri okundu; sınırı aşan giriş reddedildi.",
       "next": "Diller arası anlam eşleşmesi farklı iş; bu testte tamamlanmadı."
+    },
+    {
+      "date": "2026-12-12",
+      "category": "release",
+      "state": "done",
+      "label": "GitHub başlangıcı",
+      "title": "Proje kodu sürüm takibine girdi",
+      "summary": "İlk GitHub kaydıyla değişiklikler sürüm sürüm izlenebilir oldu.",
+      "change": "Uygulamanın kod geçmişi ve izole çalışma dalları için temel oluşturuldu.",
+      "proof": "Ana projenin ilk sürüm kaydı doğrulandı.",
+      "next": "Bu, barındırma veya canlıya çıkış kabulü değildi."
+    },
+    {
+      "date": "2026-12-10",
+      "category": "backend",
+      "state": "done",
+      "label": "Teknik paket",
+      "title": "İlk full-stack paket teslimi",
+      "summary": "Arayüz, sunucu, veri katmanı ve kurulum rehberi tek pakette toplandı.",
+      "change": "Tarayıcıdan görünen prototipin arkasına çalıştırılabilir bir uygulama paketi eklendi.",
+      "proof": "Kaynak kod, kurulum ve API rehberleri ile birlikte teslim edildi.",
+      "next": "Bu erken paket, bugünkü şema veya yayın kabulü değildir."
+    },
+    {
+      "date": "2026-12-06",
+      "category": "urun",
+      "state": "done",
+      "label": "Prototip",
+      "title": "NWODA adıyla ilk prototip çalışması",
+      "summary": "İlk web prototipinde NWODA adıyla profil ve düşünsel uyum fikri geliştirilmeye başlandı.",
+      "change": "Fikir, tarayıcıda gösterilebilir ve adım adım düzenlenebilir bir HTML prototipine dönüştü.",
+      "proof": "İlk NWODA çalışma kaydı ve aynı güne ait prototip arşivi doğrulandı.",
+      "next": "İlk prototip, bugün çalışan ürün özelliklerinin listesi değildir."
     }
   ]
 }
