@@ -12,7 +12,7 @@
   "categories": [
     {
       "id": "urun",
-      "title": "Ürün",
+      "title": "Keşif ve Kapsam",
       "items": [
         {
           "id": "product-purpose",
@@ -27,12 +27,6 @@
           "summary": "İlk portre, gizlilik ve diller arası keşif hedefe alındı."
         },
         {
-          "id": "privacy-behavior",
-          "title": "Görünürlük kuralları",
-          "state": "done",
-          "summary": "Yeni üye düşünceleri özel başlar; paylaşım ayrı bir seçimdir."
-        },
-        {
           "id": "tags-slot",
           "title": "Tags’in ilk sürümdeki yeri",
           "state": "done",
@@ -45,28 +39,17 @@
           "summary": "Pilot sürümü yalnız kabul tamamlandıktan sonra davetlilerle paylaşılacak."
         }
       ],
-      "reports": [
-        {
-          "title": "Yeni düşünce: özel başlangıç",
-          "level": "Yerel"
-        }
-      ]
+      "reports": []
     },
     {
       "id": "frontend",
-      "title": "Frontend",
+      "title": "UX ve Arayüz",
       "items": [
         {
           "id": "visual-reference",
           "title": "Görsel referans",
           "state": "done",
           "summary": "Zihin portresinin tasarım tabanı seçildi."
-        },
-        {
-          "id": "private-form",
-          "title": "İlk düşünce formu",
-          "state": "done",
-          "summary": "Özel başlangıç ve bilinçli görünürlük seçimi yerelde doğrulandı."
         },
         {
           "id": "save-skip",
@@ -96,29 +79,83 @@
       "reports": [
         {
           "title": "Düzenlemede 180 karakter uyumu",
-          "level": "CI"
+          "level": "CI",
+          "change": "Düzenleyici ve kayıt doğrulaması aynı 180 görünür karakter sınırına bağlandı.",
+          "proof": "180 karakterlik portre kaydedilip yeniden açıldı ve düzenlendi."
         },
         {
           "title": "İlk kayıttan portreye geçiş",
-          "level": "CI"
+          "level": "CI",
+          "change": "Başarılı ilk kayıt kullanıcıyı kendi portresine taşıyor.",
+          "proof": "Tarayıcıda Kaydet → My Space → yenileme zincirinde aynı portre geri geldi."
         },
         {
           "title": "Atla: boş alanın korunması",
-          "level": "CI"
+          "level": "CI",
+          "change": "Atla seçimi portre oluşturmadan hatırlanıyor.",
+          "proof": "Yenileme ve temiz oturumdan sonra alan boş kaldı. Atlamayan hesap başlangıç akışında kaldı."
         },
         {
           "title": "Normal kayıtta 180 görünür karakter",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Normal ekleme de ilk kayıtla aynı uzunluk kuralını kullanıyor.",
+          "proof": "180 karakter kabul edildi, 181 reddedildi. Geçerli kayıt geri okundu."
         },
         {
           "title": "İlk özel portre ve Atla birlikte",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "İlk portre ve Atla aynı koşuda iki ayrı hesapta denendi.",
+          "proof": "Biri özel portresini yeniden girişte gördü. Diğeri boş My Space’e döndü."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Kimlik ve Gizlilik",
+      "items": [
+        {
+          "id": "privacy-behavior",
+          "title": "Görünürlük kuralları",
+          "state": "done",
+          "summary": "Yeni üye düşünceleri özel başlar; paylaşım ayrı bir seçimdir."
+        },
+        {
+          "id": "private-form",
+          "title": "İlk düşünce formu",
+          "state": "done",
+          "summary": "Özel başlangıç ve bilinçli görünürlük seçimi yerelde doğrulandı."
+        },
+        {
+          "id": "real-auth",
+          "title": "Gerçek kimlik doğrulama provası",
+          "state": "done",
+          "summary": "Ayrı test ortamına iki sentetik hesapla girildi; uygulama ekranı bu provanın dışında."
+        },
+        {
+          "id": "roles",
+          "title": "Özel kayıt erişimi",
+          "state": "done",
+          "summary": "İzinler ve hesaplar arası gizlilik ayrı test ortamında doğrulandı."
+        }
+      ],
+      "reports": [
+        {
+          "title": "Yeni düşünce: özel başlangıç",
+          "level": "Yerel",
+          "change": "Yeni düşüncenin görünürlüğü varsayılan olarak Özel.",
+          "proof": "Yeni form ve kayıt sonrası tekrar açılan form Özel geldi. Kullanıcının açık veya çevreye özel seçimi korundu."
+        },
+        {
+          "title": "Oturum ve parola yenileme provası",
+          "level": "Yerel",
+          "change": "Parola yenileme ayrı hesap ve ortamda denendi.",
+          "proof": "Yeni parola ile giriş başarılı oldu, eski parola kabul edilmedi. Ortak staging e-posta kabulü değildir."
         }
       ]
     },
     {
       "id": "backend",
-      "title": "Backend",
+      "title": "API ve İş Kuralları",
       "items": [
         {
           "id": "identity",
@@ -160,25 +197,33 @@
       "reports": [
         {
           "title": "Ortak düşünce doğrulaması",
-          "level": "CI"
+          "level": "CI",
+          "change": "Yazılan düşünceyi doğrulama kuralları ortaklaştırıldı.",
+          "proof": "Türkçe harf örneklerinde eşleşmesi gereken ve ayrı kalması gereken ifadeler test edildi. Diller arası anlam eşleşmesi bu kontrolün dışında."
         },
         {
           "title": "İlk portre kayıt akışı",
-          "level": "CI"
+          "level": "CI",
+          "change": "İlk özel portre sunucuda tek işlem olarak kaydoluyor.",
+          "proof": "Tarayıcı ve ayrı test veritabanı aynı kayıt sonucunu verdi."
         },
         {
           "title": "Atla sonrası ilk düşünce kaydı",
-          "level": "CI"
+          "level": "CI",
+          "change": "Atlayan üye sonradan ilk düşüncesini ekleyebiliyor.",
+          "proof": "İlk düşünce %100 olarak kaydedildi ve temiz oturumdan sonra geri okundu."
         },
         {
           "title": "İki süreçte tek kayıt ve tekrar deneme",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Bağlantı koparsa aynı işlem başka bir uygulama sürecinden devam edebiliyor.",
+          "proof": "İlk yazım tamamlandıktan sonra yanıt kesildi. Tekrar denemede aynı sonuç döndü ve ikinci kayıt oluşmadı."
         }
       ]
     },
     {
       "id": "database",
-      "title": "Veritabanı",
+      "title": "Veri ve Kalıcılık",
       "items": [
         {
           "id": "isolated-db",
@@ -191,12 +236,6 @@
           "title": "Portre, geçmiş ve kayıt şeması",
           "state": "done",
           "summary": "Şema ayrı test veritabanında kuruldu ve doğrulandı."
-        },
-        {
-          "id": "roles",
-          "title": "Özel kayıt erişimi",
-          "state": "done",
-          "summary": "İzinler ve hesaplar arası gizlilik ayrı test ortamında doğrulandı."
         },
         {
           "id": "persistence",
@@ -220,33 +259,45 @@
       "reports": [
         {
           "title": "Şifreli yedek provası",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Yedek, kaynak ortamdan ayrı bir hedefte geri yüklendi.",
+          "proof": "Sentetik kayıtlarla şifreli yedeğin okunabildiği doğrulandı. Gerçek veri geri dönüşü bu provanın dışında."
         },
         {
           "title": "Eski portrelerin doğru okunması",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Eski portre biçimi, geçerli güncel portrenin okunmasını engellemiyor.",
+          "proof": "Mobil ve masaüstü genişliğinde aynı güncel portre gösterildi; kaynak kayıtlar değişmedi."
         },
         {
           "title": "Kabul şemasının kurulum provası",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Yeni kabul şeması sıfırdan kurulabilir hâle getirildi.",
+          "proof": "Boş izole ortamda kurulum, tablo yapısı ve erişim sınırları kontrol edildi."
         },
         {
           "title": "Test ortamlarının ayrılması",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Yazılabilir aday ile salt okunur aday ayrı test hedefine sabitlendi.",
+          "proof": "Yerel kontrollerde yanlış hedef kabul edilmedi. Bu, barındırılan bağlantı kanıtı değildi."
         },
         {
           "title": "Ayrı veritabanında şema ve izinler",
-          "level": "Ayrı test"
+          "level": "Ayrı test",
+          "change": "Ayrı test veritabanında şema kuruldu; erişim kuralları kontrol edildi.",
+          "proof": "Uygulama için gerekli dar erişim ile anonim ve üye erişimleri ayrı karşılaştırıldı."
         },
         {
           "title": "Ayrı veritabanında kayıt ve gizlilik",
-          "level": "Ayrı test"
+          "level": "Ayrı test",
+          "change": "Yerelde çalışan uygulama ayrı test veritabanında gerçek bir özel portre yazdı.",
+          "proof": "Kayıt yeniden girişte korundu; diğer test hesabına gösterilmedi. Korunan bağlantının önizlemeden geçmesi ayrıca bekleniyor."
         }
       ]
     },
     {
       "id": "mobile",
-      "title": "Mobile/PWA",
+      "title": "Mobil ve PWA",
       "items": [
         {
           "id": "mobile-sized",
@@ -270,11 +321,15 @@
       "reports": [
         {
           "title": "Dar ekranda özel düşünce ve yüzde kilidi",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Dar ekranda 180 karakterli özel düşünce ve %55 kilit korundu.",
+          "proof": "Yeniden girişte düşünce eksiksiz geldi; Atla hesabı boş kaldı. Bu fiziksel telefon testi değildi."
         },
         {
           "title": "Dar ve geniş ekranda kayıt tekrarı",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "390 ve 1440 pikselde kayıp yanıt ve tekrar deneme işlendi.",
+          "proof": "İki genişlik bağımsız temiz başlangıçtan çalıştı; ilk kayıt tek kaldı."
         }
       ]
     },
@@ -287,12 +342,6 @@
           "title": "Birleşik yerel regresyon",
           "state": "done",
           "summary": "İlk kayıt, yeniden giriş, tekrar deneme ve gizlilik aynı provada geçti."
-        },
-        {
-          "id": "real-auth",
-          "title": "Gerçek kimlik doğrulama provası",
-          "state": "done",
-          "summary": "Ayrı test ortamına iki sentetik hesapla girildi; uygulama ekranı bu provanın dışında."
         },
         {
           "id": "protected-preview",
@@ -321,22 +370,96 @@
       ],
       "reports": [
         {
-          "title": "Oturum ve parola yenileme provası",
-          "level": "Yerel"
-        },
-        {
           "title": "Salt okunur kurtarma provası",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Kurtarma sürümü gerçek portreyi gösteriyor fakat yazmıyor.",
+          "proof": "Önceden açık kalmış düzenleyicinin kaydı reddedildi; yanlış başarı mesajı ve otomatik kayıt oluşmadı."
         },
         {
           "title": "Yeni şemada birleşik üye kabulü",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "İlk kayıt, Atla, gizlilik ve tekrar deneme yeni şemada birleştirildi.",
+          "proof": "Mobil ve masaüstü koşularında kalıcı sayımlar ve yeniden giriş sonucu tutarlı kaldı."
         },
         {
           "title": "Yeni şemada salt okunur kurtarma",
-          "level": "Yerel"
+          "level": "Yerel",
+          "change": "Yeni şemayla salt okunur aday tekrar karşılaştırıldı.",
+          "proof": "Eski düzenleyicinin kaydı iki genişlikte reddedildi; okunan portre ve veri değişmedi."
         }
       ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "category": "release",
+      "state": "now",
+      "title": "Korumalı önizleme ve bağlantı kabulü",
+      "summary": "Korumalı önizleme hazır. Uygulamanın bu ortamdan veri yazıp tekrar okuyabildiği henüz kanıtlanmadı.",
+      "change": "Önizleme ile ortak test ortamını ayrı tuttuk. Derlemenin hazır olmasını, çalışan kullanıcı akışı olarak saymıyoruz.",
+      "proof": "Önizleme açılıyor; bağlantı ve tarayıcı akışı henüz geçmedi.",
+      "next": "Ayrı ortamda ilk kayıt → yeniden giriş → özel kaydın korunması."
+    },
+    {
+      "date": "2026-12-18",
+      "category": "database",
+      "state": "done",
+      "title": "Ayrı veritabanında özel kayıt",
+      "summary": "Yerel uygulamadan gerçek bir test veritabanına yazdık ve sonucu yeniden girişte okuduk.",
+      "change": "Şema ve erişim sınırları ayrı test ortamında kontrol edildi.",
+      "proof": "Bir test hesabında tek özel portre kaldı; ikinci hesap göremedi.",
+      "next": "Korumalı önizlemenin aynı kabulü ayrı olarak geçmesi gerekiyor."
+    },
+    {
+      "date": "2026-12-17",
+      "category": "release",
+      "state": "done",
+      "title": "Yeni şemada birleşik tarayıcı kabulü",
+      "summary": "İlk kayıt, Atla ve kayıp yanıt senaryoları aynı veritabanında çalıştı.",
+      "change": "Mobil ve masaüstü koşularını ayrı temiz başlangıçlardan çalıştırdık. Tekrar deneme başka bir uygulama sürecine gitti.",
+      "proof": "Her iki koşuda tek kayıt kaldı; yeniden giriş ve veritabanı yeniden başlatma sonrası sonuç korundu.",
+      "next": "Yerel kabul; barındırılan önizleme ve gerçek telefon ayrı."
+    },
+    {
+      "date": "2026-12-17",
+      "category": "release",
+      "state": "done",
+      "title": "Salt okunur kurtarma provası",
+      "summary": "Sorun anında üye kendi portresini okuyabildi, eski sekmeden gelen kayıt reddedildi.",
+      "change": "Kurtarma sürümüne geçerken açık düzenleyici, gerçek oturum ve önceki portre verisi korundu.",
+      "proof": "Reddedilen kayıt başarı gibi gösterilmedi; otomatik tekrar ve veri değişikliği olmadı.",
+      "next": "Yerel prova; korumalı önizlemede geçiş ve geri dönüş ayrıca doğrulanacak."
+    },
+    {
+      "date": "2026-12-17",
+      "category": "privacy",
+      "state": "done",
+      "title": "Özel varsayılan ve açık paylaşım seçimi",
+      "summary": "Yeni düşünce Özel başladı. Açık paylaşım yalnız kullanıcının seçiminden sonra kaydoldu.",
+      "change": "Boş ve dolu portre, kayıt sonrası yeni form ve yenileme ayrı kontrol edildi.",
+      "proof": "Üye seçimi korundu; demo davranışı değişmedi.",
+      "next": "Yerel kabul; ortak staging veya canlı kullanıcıya açılmadı."
+    },
+    {
+      "date": "2026-12-16",
+      "category": "backend",
+      "state": "done",
+      "title": "İlk kayıt, Atla ve yeniden deneme",
+      "summary": "İlk kayıt tek işlem olarak kalıyor. Atlamak boş bir alan bırakıyor.",
+      "change": "Kayıt başarılı olup cevap kesildiğinde tekrar deneme aynı sonucu döndürüyor. Atla, portre oluşturmadan hesapta ayrı tutuluyor.",
+      "proof": "Yenileme ve yeniden giriş sonucu korudu; başka hesap özel portreyi göremedi.",
+      "next": "CI ve ayrı yerel tarayıcı kabulü."
+    },
+    {
+      "date": "2026-12-16",
+      "category": "frontend",
+      "state": "done",
+      "title": "Ortak düşünce ve karakter kuralları",
+      "summary": "İlk giriş ve düzenleme aynı metin sınırına bağlandı.",
+      "change": "Görünür karakter sayımı ve Türkçe harf eşleştirmesi ayrı test edildi.",
+      "proof": "180 karakter saklandı ve geri okundu; sınırı aşan giriş reddedildi.",
+      "next": "Diller arası anlam eşleşmesi farklı iş; bu testte tamamlanmadı."
     }
   ]
 }
