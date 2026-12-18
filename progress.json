@@ -3,7 +3,7 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Korumalı önizleme bağlantı kabulü",
+    "title": "Korumalı önizleme · Bağlantı teyidi bekleniyor",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
@@ -488,7 +488,7 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "now",
-          "summary": "Korumalı önizleme hazır. İlk kayıt ve yeniden girişin uçtan uca kabulü, veritabanı bağlantısı doğrulandıktan sonra yapılacak.",
+          "summary": "Şifreli bağlantı doğrulandı. Veritabanı oturumu ve ilk kayıt kabulü açık; test erişimi bekleme süresince duraklatıldı.",
           "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
         },
         {
@@ -553,10 +553,21 @@
       "category": "release",
       "state": "now",
       "title": "Korumalı önizleme ve bağlantı kabulü",
-      "summary": "Korumalı önizleme hazır ve şifreli bağlantı doğrulandı. Veritabanı oturumu ve kullanıcı akışı henüz kabul edilmedi.",
-      "change": "Önizleme ile ortak test ortamını ayrı tuttuk. Derlemenin hazır olmasını, çalışan kullanıcı akışı olarak saymıyoruz.",
-      "proof": "Şifreli bağlantı geçti; veri yazma, yeniden giriş ve gizlilik bu ortamda henüz doğrulanmadı.",
-      "next": "Sağlayıcı teyidi → veritabanı oturumu → ayrı ortamda ilk kayıt ve yeniden giriş."
+      "summary": "Şifreli bağlantı doğrulandı. Veritabanı oturumu açılmadı; kullanıcı akışı kabul edilmedi.",
+      "change": "Korumalı önizleme ortak test ortamından ayrı tutuldu. İnceleme sürerken ayrı ortamın geçici yazma erişimi duraklatıldı.",
+      "proof": "Şifreli bağlantı geçti. İlk kayıt, yeniden giriş ve gizlilik bu önizlemede henüz doğrulanmadı.",
+      "next": "Sağlayıcı teyidinden sonra yalnız ayrı ortamda ilk kayıt, yeniden giriş ve gizlilik kontrolü."
+    },
+    {
+      "date": "2026-12-18",
+      "category": "release",
+      "state": "done",
+      "label": "Tanıtım yayını",
+      "title": "HTTPS · Ayrı tanıtım sayfası",
+      "summary": "NWODA’nın tanıtım sayfası güvenli bağlantıyla yayına alındı.",
+      "change": "Tanıtım dosyası, üye uygulamasından ve veri altyapısından ayrı yayınlandı.",
+      "proof": "Ana adres HTTPS üzerinden tanıtım sayfasını sunuyor.",
+      "next": "Bu yayın üye uygulamasını veya davetli pilotu açmadı."
     },
     {
       "date": "2026-12-18",
