@@ -69,6 +69,33 @@
           "level": "Karar",
           "proof": "İlk sürümde sekme kısa bir yakında notu taşıyacak."
         }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "Pilot kapsamı ve başarı eşiği",
+          "summary": "V30’da baştan sona denenecek akışları, pilot geri bildirimini ve durdurma ölçütünü netleştir."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Çok dilli Discover senaryoları",
+          "summary": "Aynı dil ve tüm diller seçeneklerini, eşdeğer ve eşdeğer olmayan örneklerle kabul et."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Yayın kapsamı ve ülke hazırlığı",
+          "summary": "Dil, saat dilimi, destek ve hedef pazarlardaki gizlilik ve yaş gerekliliklerini incele; kapsam dışı bölgeleri ayrı tut."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "İçerik ve topluluk kuralları",
+          "summary": "Bildirim ve itiraz yolunu belirle; Tags gibi sonraki özellikleri pilot ölçütüne ekleme."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Davetli pilot geri bildirimi",
+          "summary": "Görev tamamlama, güven ve destek sorunlarını incele; açık yayına geçmeden kritik geri bildirimleri kapat."
+        }
       ]
     },
     {
@@ -168,6 +195,33 @@
           "level": "Tasarım",
           "proof": "Tasarım referansı; gerçek uygulama kabulü değil."
         }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "My Space ve Timeline kabulü",
+          "summary": "Portre, ağırlık ve geçmiş görünümlerini; boş, yükleniyor, hata ve yeniden deneme durumlarıyla doğrula."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Discover, Circle ve profil ekranları",
+          "summary": "Arama, filtre, davet durumları, gizlilik ve QR geçişlerinde kullanıcıya doğru sonucu göster."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Erişilebilirlik ve tarayıcı uyumu",
+          "summary": "Klavye, odak, kontrast, ekran okuyucu ve tarayıcı matrisini 390 ve 1440 px kabulüne ekle."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Performans ve yerelleştirme",
+          "summary": "Yavaş ağ, uzun metin, açık/koyu tema ve kullanılan dillerde temel akışları ölç."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Gerçek kullanım regresyonu",
+          "summary": "Pilot sırasında hataları ve yavaşlayan ekranları izle; kritik arayüz sorunları kapanmadan kapsamı büyütme."
+        }
       ]
     },
     {
@@ -207,7 +261,8 @@
           "date": "2026-12-19",
           "level": "Yerel",
           "plain": "Ziyaretçi yalnız açık düşünce metnini gördü; düşünce gizlenince erişim kalktı.",
-          "proof": "Yerel PostgreSQL ve sayfa modülü doğrulandı. Yönetilen ortam veya tarayıcı kabulü değil."
+          "proof": "Yerel PostgreSQL ve sayfa modülü doğrulandı. Yönetilen ortam veya tarayıcı kabulü değil.",
+          "hour": "16:49"
         },
         {
           "title": "Çevreye özel erişim kuralı",
@@ -255,6 +310,33 @@
           "plain": "Bir üyenin gizli portresi başka bir hesaba görünmedi.",
           "level": "Ayrı test",
           "proof": "Portre sahibinin okuyabildiği veriyi ikinci test hesabı okuyamadı."
+        }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "Gerçek giriş ve kurtarma",
+          "summary": "Google, e-posta/OTP, parola sıfırlama, çıkış ve oturum süresi akışlarını ayrı hesaplarla doğrula."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Görünürlük ve hesap izolasyonu",
+          "summary": "Public, Private ve Circle-only için ziyaretçi, üye, dış hesap ve izin iptalinin etkisini gerçek akışta ayrı doğrula."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Veri hakları ve açıklamalar",
+          "summary": "Gizlilik metni, gerekli rıza, veriyi dışa aktarma ve hesap silmeyi kullanıcı gözünden doğrula."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Güvenlik ve kötüye kullanım kontrolleri",
+          "summary": "İzin denetimi, oturum koruması, hız sınırları, şikâyet ve engelleme için savunma kontrollerini tamamla."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Gizlilik ve olay müdahalesi",
+          "summary": "Yetkili yanıt sorumlusu ve erişimi kesme adımları hazır olsun; gizlilik sorunu varsa açılışı durdur."
         }
       ]
     },
@@ -342,6 +424,38 @@
           "date": "2026-12-17",
           "plain": "Bağlantı kopup kullanıcı tekrar denediğinde ikinci portre oluşmuyor."
         }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "Aday doğrulama ve birleşik regresyon",
+          "summary": "Aynı adayda ilk kayıt, Atla, yeniden giriş, kayıp yanıt ve tekrar denemeyi birlikte çalıştır."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Portre düzenleme sözleşmesi",
+          "summary": "Ağırlık kilitleri, eşzamanlı düzenleme, geçmişi koruma ve hata sonrası tekrarın sonuçlarını doğrula."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Circle davet durumları",
+          "summary": "Davet, karşı teklif, kabul, ret ve iptalin yalnız doğru hesaplarca yapılabildiğini kanıtla."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Çok dilli eşleşme ve sınırlandırma",
+          "summary": "Anlam eşleşmesini, izinli veri kapsamını, boş sonuçları ve gecikme davranışını ölç."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Gözlemleme ve dayanıklılık",
+          "summary": "Hata ve gecikme alarmları, kuyruk/yeniden deneme sınırları ve testte ölçülmüş kapasite eşikleri kur."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Yük altında uygulama kabulü",
+          "summary": "Kayıt, giriş ve aramanın pilot yükünde çalıştığını; limit aşıldığında güvenli şekilde durduğunu doğrula."
+        }
       ]
     },
     {
@@ -389,7 +503,8 @@
           "date": "2026-12-19",
           "level": "Korumalı önizleme",
           "plain": "Özel portre kaydedildi ve yeniden girişte geri geldi.",
-          "proof": "İzole test veritabanıyla gerçek üye akışı geçti; ortak ortama geçilmedi."
+          "proof": "İzole test veritabanıyla gerçek üye akışı geçti; ortak ortama geçilmedi.",
+          "hour": "16:33"
         },
         {
           "title": "Şifreli yedek provası",
@@ -451,6 +566,33 @@
           "date": "2026-12-18",
           "plain": "Yerel çalışan uygulamayla kaydedilen özel portre, yeniden girişte geri geldi."
         }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "Aday şema ve izin eşleşmesi",
+          "summary": "Adayın kullandığı tabloları, geçiş sırasını ve en dar erişim kurallarını temiz test hedefinde doğrula."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Kayıt ve geri dönüş bütünlüğü",
+          "summary": "Tekrarlanan kayıt, yarım işlem ve salt okunur geri dönüş sonrasında verinin ve izinlerin değişmediğini karşılaştır."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Yedek ve geri yükleme provası",
+          "summary": "Yedeğin alınmasını, ayrı ortamda geri yüklenmesini, veri kaybı ve kurtarma süresi hedeflerini ölç."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Saklama, silme ve kaynak sınırları",
+          "summary": "Saklama süresi, silme zinciri, büyüme tahmini ve bağlantı kapasitesini doğrula."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Canlı veri kontrolü",
+          "summary": "Sınırlı erişimde bağlantı, hata ve gecikme alarmlarını izle; kabul sınırı aşılırsa büyütme."
+        }
       ]
     },
     {
@@ -498,6 +640,33 @@
           "technicalTitle": "Responsive retry test · 390 ve 1440 px",
           "date": "2026-12-17",
           "plain": "Dar ve geniş tarayıcı pencerelerinde tekrar denemek ikinci kayıt oluşturmadı."
+        }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "Fiziksel telefon kabulü",
+          "summary": "iOS Safari ve Android Chrome’da klavye, dokunma, odağın geri dönmesi ve kayıt akışını dene."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Dar ekran ve yardımcı teknoloji",
+          "summary": "Küçük ekran, büyük metin, ekran okuyucu ve açık/koyu temada temel akışları doğrula."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Düşük ağ ve kesintiden dönüş",
+          "summary": "Kayıt yanıtı kaybolduğunda tek kayıt kaldığını, bağlantı yokken durumun doğru anlatıldığını kanıtla."
+        },
+        {
+          "phase": "Kapsama bağlı",
+          "title": "PWA kurulum ve oturum",
+          "summary": "PWA ilk yayına alınırsa yükleme, oluşturulan kısayol, güncelleme ve çıkış sonrası özel verinin önbellekte kalmamasını doğrula."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Mobil pilot geri bildirimi",
+          "summary": "Gerçek telefonlarda giriş, kayıt, paylaşım ve QR akışından gelen kritik sorunları gider."
         }
       ]
     },
@@ -548,7 +717,8 @@
           "date": "2026-12-19",
           "level": "Korumalı önizleme",
           "plain": "Bir test üyesi kendi özel portresini yeniden gördü; başka hesap göremedi.",
-          "proof": "Giriş, kayıt, yeniden girişte kalıcılık ve hesap izolasyonu aynı korumalı önizlemede doğrulandı."
+          "proof": "Giriş, kayıt, yeniden girişte kalıcılık ve hesap izolasyonu aynı korumalı önizlemede doğrulandı.",
+          "hour": "16:33"
         },
         {
           "title": "Salt okunur kurtarma provası",
@@ -580,6 +750,38 @@
           "date": "2026-12-18",
           "plain": "Yeni şemadaki kurtarma sürümü portreyi okuyabildi; veriye yazmadı."
         }
+      ],
+      "roadmap": [
+        {
+          "phase": "Pilot öncesi",
+          "title": "Değişmez aday ve birleşik test raporu",
+          "summary": "Tek adayın kaynak, derleme, tarayıcı ve test veritabanı kanıtlarını karşılaştır."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Salt okunur geri dönüş provası",
+          "summary": "Önceki verinin okunabildiğini, açık sekmede yazmanın reddedildiğini ve kaydın değişmediğini doğrula."
+        },
+        {
+          "phase": "Pilot öncesi",
+          "title": "Korumalı ortak test ve insan kabulü",
+          "summary": "Onaylı adayın tarayıcı, Auth ve veri zincirini ekipçe tamamla; kritik engel varsa yayın kararı verme."
+        },
+        {
+          "phase": "Yayın öncesi",
+          "title": "Alan adı, TLS ve işletim hazırlığı",
+          "summary": "Canlı adres, şifreli trafik, izleme, destek ve geri dönüş sorumlularını test et."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Davetli pilot ve kontrollü genişleme",
+          "summary": "Sınırlı erişimle başla; hata, performans, güvenlik ve destek ölçütleri sağlanırsa erişimi adım adım genişlet."
+        },
+        {
+          "phase": "Kademeli açılış",
+          "title": "Genel erişim kararı",
+          "summary": "Diğer alanların gerekli kabul kanıtları ve geri dönüş planı onaylanınca dünya çapında erişime geç; açık riskte yayınlama."
+        }
       ]
     }
   ],
@@ -603,7 +805,8 @@
       "summary": "Giriş, özel kayıt, yeniden giriş ve hesap izolasyonu doğrulandı.",
       "change": "İzole önizleme ayrı test veritabanından çalıştı.",
       "proof": "İlk üye özel portresine yeniden girişten sonra ulaştı; ikinci sentetik hesap aynı kaydı göremedi.",
-      "next": "Bu prova ortak test sürümünü veya pilot yayını açmadı."
+      "next": "Bu prova ortak test sürümünü veya pilot yayını açmadı.",
+      "hour": "16:33"
     },
     {
       "date": "2026-12-19",
@@ -729,7 +932,9 @@
       "summary": "İlk web prototipinde NWODA adıyla profil ve düşünsel uyum fikri geliştirilmeye başlandı.",
       "change": "Fikir, tarayıcıda gösterilebilir ve adım adım düzenlenebilir bir HTML prototipine dönüştü.",
       "proof": "İlk NWODA çalışma kaydı ve aynı güne ait prototip arşivi doğrulandı.",
-      "next": "İlk prototip, bugün çalışan ürün özelliklerinin listesi değildir."
+      "next": "İlk prototip, bugün çalışan ürün özelliklerinin listesi değildir.",
+      "hour": "19:57"
     }
-  ]
+  ],
+  "updatedHour": "17:24"
 }
