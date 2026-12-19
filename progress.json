@@ -73,30 +73,47 @@
       "roadmap": [
         {
           "phase": "Pilot öncesi",
-          "title": "Pilot kapsamı ve başarı eşiği",
-          "summary": "V30’da baştan sona denenecek akışları, pilot geri bildirimini ve durdurma ölçütünü netleştir."
+          "title": "NWODA PRD ve pilot kapsamı",
+          "summary": "Hedef kullanıcı, zihin portresinin ilk değer anı, gizlilik kuralları, pilot sınırları ve olumlu/olumsuz kabul senaryolarını tek onaylı PRD’de birleştir.",
+          "standardStepId": "PRODUCT-PRD",
+          "standardTitle": "Ürün Gereksinimleri Belgesi (PRD)",
+          "standardEvidence": "Kullanıcı, problem, başarı, kapsam ve test edilebilir ana akış onaylandı."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Çok dilli Discover senaryoları",
-          "summary": "Aynı dil ve tüm diller seçeneklerini, eşdeğer ve eşdeğer olmayan örneklerle kabul et."
+          "summary": "Aynı dil ve tüm diller seçeneklerini, eşdeğer ve eşdeğer olmayan örneklerle kabul et.",
+          "standardStepId": "PRODUCT-CORE-SCENARIOS",
+          "standardTitle": "Çekirdek kullanıcı senaryoları",
+          "standardEvidence": "Ana, hata ve dışta bırakma senaryoları yazıldı; beklenen sonuçlar ölçülebilir."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Yayın kapsamı ve ülke hazırlığı",
-          "summary": "Dil, saat dilimi, destek ve hedef pazarlardaki gizlilik ve yaş gerekliliklerini incele; kapsam dışı bölgeleri ayrı tut."
+          "summary": "Dil, saat dilimi, destek ve hedef pazarlardaki gizlilik ve yaş gerekliliklerini incele; kapsam dışı bölgeleri ayrı tut.",
+          "standardStepId": "PRODUCT-MARKET-READINESS",
+          "standardTitle": "Pazar ve yayın kapsamı",
+          "standardEvidence": "Hedef kullanıcı, dil, bölge, erişim ve kapsam dışı seçenekler kaydedildi."
         },
         {
           "phase": "Yayın öncesi",
           "title": "İçerik ve topluluk kuralları",
-          "summary": "Bildirim ve itiraz yolunu belirle; Tags gibi sonraki özellikleri pilot ölçütüne ekleme."
+          "summary": "Bildirim ve itiraz yolunu belirle; Tags gibi sonraki özellikleri pilot ölçütüne ekleme.",
+          "standardStepId": "PRODUCT-POLICY",
+          "standardTitle": "Ürün kuralları ve istisnalar",
+          "standardEvidence": "Kullanıcı eylemleri, kurallar, istisnalar ve çözümlenmemiş kararlar ayrıldı."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Davetli pilot geri bildirimi",
-          "summary": "Görev tamamlama, güven ve destek sorunlarını incele; açık yayına geçmeden kritik geri bildirimleri kapat."
+          "summary": "Görev tamamlama, güven ve destek sorunlarını incele; açık yayına geçmeden kritik geri bildirimleri kapat.",
+          "standardStepId": "PRODUCT-PILOT-LEARN",
+          "standardTitle": "Pilot başarı ölçütü ve geri bildirim",
+          "standardEvidence": "Ölçüt, örnek kullanıcı, geri bildirim ve durdurma eşiği belirlendi."
         }
-      ]
+      ],
+      "standardStageId": "PRODUCT",
+      "standardStageTitle": "Keşif ve Ürün Tanımı"
     },
     {
       "id": "frontend",
@@ -200,29 +217,46 @@
         {
           "phase": "Pilot öncesi",
           "title": "My Space ve Timeline kabulü",
-          "summary": "Portre, ağırlık ve geçmiş görünümlerini; boş, yükleniyor, hata ve yeniden deneme durumlarıyla doğrula."
+          "summary": "Portre, ağırlık ve geçmiş görünümlerini; boş, yükleniyor, hata ve yeniden deneme durumlarıyla doğrula.",
+          "standardStepId": "UI-CORE-FLOW",
+          "standardTitle": "Ana akış ve ekran durumları",
+          "standardEvidence": "Normal, boş, bekleme, hata ve yeniden deneme durumları gösterildi."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Discover, Circle ve profil ekranları",
-          "summary": "Arama, filtre, davet durumları, gizlilik ve QR geçişlerinde kullanıcıya doğru sonucu göster."
+          "summary": "Arama, filtre, davet durumları, gizlilik ve QR geçişlerinde kullanıcıya doğru sonucu göster.",
+          "standardStepId": "UI-SECONDARY-FLOWS",
+          "standardTitle": "Destekleyici akışlar ve gezinme",
+          "standardEvidence": "Alt sayfalar, geri dönüş ve yetkiye göre görünüm doğrulandı."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Erişilebilirlik ve tarayıcı uyumu",
-          "summary": "Klavye, odak, kontrast, ekran okuyucu ve tarayıcı matrisini 390 ve 1440 px kabulüne ekle."
+          "summary": "Klavye, odak, kontrast, ekran okuyucu ve tarayıcı matrisini 390 ve 1440 px kabulüne ekle.",
+          "standardStepId": "UI-A11Y-COMPAT",
+          "standardTitle": "Erişilebilirlik ve istemci uyumu",
+          "standardEvidence": "Klavye, ekran okuyucu, kontrast ve hedef tarayıcılar/istemciler test edildi."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Performans ve yerelleştirme",
-          "summary": "Yavaş ağ, uzun metin, açık/koyu tema ve kullanılan dillerde temel akışları ölç."
+          "summary": "Yavaş ağ, uzun metin, açık/koyu tema ve kullanılan dillerde temel akışları ölç.",
+          "standardStepId": "UI-PERF-LOCALE",
+          "standardTitle": "Ön yüz performansı ve yerelleştirme",
+          "standardEvidence": "Hedef gecikme, yavaş ağ, uzun içerik ve desteklenen diller test edildi."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Gerçek kullanım regresyonu",
-          "summary": "Pilot sırasında hataları ve yavaşlayan ekranları izle; kritik arayüz sorunları kapanmadan kapsamı büyütme."
+          "summary": "Pilot sırasında hataları ve yavaşlayan ekranları izle; kritik arayüz sorunları kapanmadan kapsamı büyütme.",
+          "standardStepId": "UI-UI-ACCEPTANCE",
+          "standardTitle": "Kullanıcı deneyimi kabulü",
+          "standardEvidence": "Mobil/masaüstü ve insan kabulünde kritik deneyim engelleri kapandı."
         }
-      ]
+      ],
+      "standardStageId": "UI",
+      "standardStageTitle": "Arayüz ve Deneyim"
     },
     {
       "id": "privacy",
@@ -316,29 +350,46 @@
         {
           "phase": "Pilot öncesi",
           "title": "Gerçek giriş ve kurtarma",
-          "summary": "Google, e-posta/OTP, parola sıfırlama, çıkış ve oturum süresi akışlarını ayrı hesaplarla doğrula."
+          "summary": "Google, e-posta/OTP, parola sıfırlama, çıkış ve oturum süresi akışlarını ayrı hesaplarla doğrula.",
+          "standardStepId": "TRUST-IDENTITY",
+          "standardTitle": "Kimlik, oturum ve kurtarma",
+          "standardEvidence": "Giriş, çıkış, süre sonu ve hesap kurtarma doğrulandı."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Görünürlük ve hesap izolasyonu",
-          "summary": "Public, Private ve Circle-only için ziyaretçi, üye, dış hesap ve izin iptalinin etkisini gerçek akışta ayrı doğrula."
+          "summary": "Public, Private ve Circle-only için ziyaretçi, üye, dış hesap ve izin iptalinin etkisini gerçek akışta ayrı doğrula.",
+          "standardStepId": "TRUST-ACCESS",
+          "standardTitle": "Yetki ve veri görünürlüğü",
+          "standardEvidence": "İzinli, izinsiz ve izin iptali senaryoları ayrı hesaplarla doğrulandı."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Veri hakları ve açıklamalar",
-          "summary": "Gizlilik metni, gerekli rıza, veriyi dışa aktarma ve hesap silmeyi kullanıcı gözünden doğrula."
+          "summary": "Gizlilik metni, gerekli rıza, veriyi dışa aktarma ve hesap silmeyi kullanıcı gözünden doğrula.",
+          "standardStepId": "TRUST-DATA-RIGHTS",
+          "standardTitle": "Veri hakları, rıza ve silme",
+          "standardEvidence": "Veri işleme/vazgeçme, erişim ve silme süreçleri test edildi."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Güvenlik ve kötüye kullanım kontrolleri",
-          "summary": "İzin denetimi, oturum koruması, hız sınırları, şikâyet ve engelleme için savunma kontrollerini tamamla."
+          "summary": "İzin denetimi, oturum koruması, hız sınırları, şikâyet ve engelleme için savunma kontrollerini tamamla.",
+          "standardStepId": "TRUST-ABUSE",
+          "standardTitle": "Uygulama güvenliği ve kötüye kullanım önleme",
+          "standardEvidence": "Savunma kontrolleri, sınırlar ve kullanıcı bildirim yolları incelendi."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Gizlilik ve olay müdahalesi",
-          "summary": "Yetkili yanıt sorumlusu ve erişimi kesme adımları hazır olsun; gizlilik sorunu varsa açılışı durdur."
+          "summary": "Yetkili yanıt sorumlusu ve erişimi kesme adımları hazır olsun; gizlilik sorunu varsa açılışı durdur.",
+          "standardStepId": "TRUST-INCIDENT",
+          "standardTitle": "Güvenlik ve gizlilik olayına müdahale",
+          "standardEvidence": "Sorumlu, kesme yolu ve bildirim koşulları hazır; prova kaydı var."
         }
-      ]
+      ],
+      "standardStageId": "TRUST",
+      "standardStageTitle": "Kimlik, Güvenlik ve Gizlilik"
     },
     {
       "id": "backend",
@@ -429,34 +480,54 @@
         {
           "phase": "Pilot öncesi",
           "title": "Aday doğrulama ve birleşik regresyon",
-          "summary": "Aynı adayda ilk kayıt, Atla, yeniden giriş, kayıp yanıt ve tekrar denemeyi birlikte çalıştır."
+          "summary": "Aynı adayda ilk kayıt, Atla, yeniden giriş, kayıp yanıt ve tekrar denemeyi birlikte çalıştır.",
+          "standardStepId": "SERVICE-E2E",
+          "standardTitle": "Birleşik temel akış regresyonu",
+          "standardEvidence": "Ana zincir, hata ve tekrar denemeler tek adayda geçti."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Portre düzenleme sözleşmesi",
-          "summary": "Ağırlık kilitleri, eşzamanlı düzenleme, geçmişi koruma ve hata sonrası tekrarın sonuçlarını doğrula."
+          "summary": "Ağırlık kilitleri, eşzamanlı düzenleme, geçmişi koruma ve hata sonrası tekrarın sonuçlarını doğrula.",
+          "standardStepId": "SERVICE-MUTATION",
+          "standardTitle": "Veri yazma ve işlem kuralları",
+          "standardEvidence": "Yazma koşulları, çakışmalar, tekrarlar ve veri bütünlüğü test edildi."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Circle davet durumları",
-          "summary": "Davet, karşı teklif, kabul, ret ve iptalin yalnız doğru hesaplarca yapılabildiğini kanıtla."
+          "summary": "Davet, karşı teklif, kabul, ret ve iptalin yalnız doğru hesaplarca yapılabildiğini kanıtla.",
+          "standardStepId": "SERVICE-STATE",
+          "standardTitle": "Durum geçişleri ve yan etkiler",
+          "standardEvidence": "İzinli ve yasak geçişler, tekrarlı istekler ve dış etkiler doğrulandı."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Çok dilli eşleşme ve sınırlandırma",
-          "summary": "Anlam eşleşmesini, izinli veri kapsamını, boş sonuçları ve gecikme davranışını ölç."
+          "summary": "Anlam eşleşmesini, izinli veri kapsamını, boş sonuçları ve gecikme davranışını ölç.",
+          "standardStepId": "SERVICE-DOMAIN",
+          "standardTitle": "Ürüne özgü iş kuralları",
+          "standardEvidence": "İş kurallarının olumlu, olumsuz ve sınır örnekleri kanıtlandı."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Gözlemleme ve dayanıklılık",
-          "summary": "Hata ve gecikme alarmları, kuyruk/yeniden deneme sınırları ve testte ölçülmüş kapasite eşikleri kur."
+          "summary": "Hata ve gecikme alarmları, kuyruk/yeniden deneme sınırları ve testte ölçülmüş kapasite eşikleri kur.",
+          "standardStepId": "SERVICE-OBSERVABILITY",
+          "standardTitle": "Gözlemlenebilirlik ve dayanıklılık",
+          "standardEvidence": "Kritik hata, gecikme, yeniden deneme ve uyarı ölçümleri var."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Yük altında uygulama kabulü",
-          "summary": "Kayıt, giriş ve aramanın pilot yükünde çalıştığını; limit aşıldığında güvenli şekilde durduğunu doğrula."
+          "summary": "Kayıt, giriş ve aramanın pilot yükünde çalıştığını; limit aşıldığında güvenli şekilde durduğunu doğrula.",
+          "standardStepId": "SERVICE-CAPACITY",
+          "standardTitle": "Kapasite ve yük kabulü",
+          "standardEvidence": "Temel servisler beklenen yükte ve sınır aşıldığında güvenli davranıyor."
         }
-      ]
+      ],
+      "standardStageId": "SERVICE",
+      "standardStageTitle": "Servisler ve İş Kuralları"
     },
     {
       "id": "database",
@@ -571,29 +642,46 @@
         {
           "phase": "Pilot öncesi",
           "title": "Aday şema ve izin eşleşmesi",
-          "summary": "Adayın kullandığı tabloları, geçiş sırasını ve en dar erişim kurallarını temiz test hedefinde doğrula."
+          "summary": "Adayın kullandığı tabloları, geçiş sırasını ve en dar erişim kurallarını temiz test hedefinde doğrula.",
+          "standardStepId": "DATA-SCHEMA",
+          "standardTitle": "Veri modeli, şema ve geçişler",
+          "standardEvidence": "Şema doğru ortama temiz uygulanıyor; erişim sınırları kanıtlandı."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Kayıt ve geri dönüş bütünlüğü",
-          "summary": "Tekrarlanan kayıt, yarım işlem ve salt okunur geri dönüş sonrasında verinin ve izinlerin değişmediğini karşılaştır."
+          "summary": "Tekrarlanan kayıt, yarım işlem ve salt okunur geri dönüş sonrasında verinin ve izinlerin değişmediğini karşılaştır.",
+          "standardStepId": "DATA-INTEGRITY",
+          "standardTitle": "Kalıcılık ve veri bütünlüğü",
+          "standardEvidence": "Kesinti, işlem tekrarı ve kurtarma sonrası veri bütünlüğü doğrulandı."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Yedek ve geri yükleme provası",
-          "summary": "Yedeğin alınmasını, ayrı ortamda geri yüklenmesini, veri kaybı ve kurtarma süresi hedeflerini ölç."
+          "summary": "Yedeğin alınmasını, ayrı ortamda geri yüklenmesini, veri kaybı ve kurtarma süresi hedeflerini ölç.",
+          "standardStepId": "DATA-RESTORE",
+          "standardTitle": "Yedekleme ve geri yükleme",
+          "standardEvidence": "Ayrı ortamda geri yükleme başarılı; veri/süre hedefleri ölçüldü."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Saklama, silme ve kaynak sınırları",
-          "summary": "Saklama süresi, silme zinciri, büyüme tahmini ve bağlantı kapasitesini doğrula."
+          "summary": "Saklama süresi, silme zinciri, büyüme tahmini ve bağlantı kapasitesini doğrula.",
+          "standardStepId": "DATA-LIFECYCLE",
+          "standardTitle": "Veri yaşam döngüsü ve kapasite",
+          "standardEvidence": "Saklama, silme, büyüme ve veri limitleri izlendi."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Canlı veri kontrolü",
-          "summary": "Sınırlı erişimde bağlantı, hata ve gecikme alarmlarını izle; kabul sınırı aşılırsa büyütme."
+          "summary": "Sınırlı erişimde bağlantı, hata ve gecikme alarmlarını izle; kabul sınırı aşılırsa büyütme.",
+          "standardStepId": "DATA-DATA-OPS",
+          "standardTitle": "Veri operasyonu ve izleme",
+          "standardEvidence": "Bağlantı, hata ve gecikme alarmları; güvenli durdurma eşiği var."
         }
-      ]
+      ],
+      "standardStageId": "DATA",
+      "standardStageTitle": "Veri ve Kalıcılık"
     },
     {
       "id": "mobile",
@@ -646,29 +734,46 @@
         {
           "phase": "Pilot öncesi",
           "title": "Fiziksel telefon kabulü",
-          "summary": "iOS Safari ve Android Chrome’da klavye, dokunma, odağın geri dönmesi ve kayıt akışını dene."
+          "summary": "iOS Safari ve Android Chrome’da klavye, dokunma, odağın geri dönmesi ve kayıt akışını dene.",
+          "standardStepId": "DEVICE-DEVICES",
+          "standardTitle": "Fiziksel cihaz kabulü",
+          "standardEvidence": "Hedef gerçek cihazlarda ana akış, klavye ve dokunma çalıştı."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Dar ekran ve yardımcı teknoloji",
-          "summary": "Küçük ekran, büyük metin, ekran okuyucu ve açık/koyu temada temel akışları doğrula."
+          "summary": "Küçük ekran, büyük metin, ekran okuyucu ve açık/koyu temada temel akışları doğrula.",
+          "standardStepId": "DEVICE-MOBILE-A11Y",
+          "standardTitle": "Küçük ekran ve erişilebilirlik",
+          "standardEvidence": "Dar ekran, büyük metin, yardımcı teknoloji ve odak test edildi."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Düşük ağ ve kesintiden dönüş",
-          "summary": "Kayıt yanıtı kaybolduğunda tek kayıt kaldığını, bağlantı yokken durumun doğru anlatıldığını kanıtla."
+          "summary": "Kayıt yanıtı kaybolduğunda tek kayıt kaldığını, bağlantı yokken durumun doğru anlatıldığını kanıtla.",
+          "standardStepId": "DEVICE-CONNECTIVITY",
+          "standardTitle": "Bağlantı kesintisi ve devam etme",
+          "standardEvidence": "Ağ kesilmesi, geri gelmesi ve güvenli tekrar davranışı kanıtlandı."
         },
         {
           "phase": "Kapsama bağlı",
           "title": "PWA kurulum ve oturum",
-          "summary": "PWA ilk yayına alınırsa yükleme, oluşturulan kısayol, güncelleme ve çıkış sonrası özel verinin önbellekte kalmamasını doğrula."
+          "summary": "PWA ilk yayına alınırsa yükleme, oluşturulan kısayol, güncelleme ve çıkış sonrası özel verinin önbellekte kalmamasını doğrula.",
+          "standardStepId": "DEVICE-DISTRIBUTION",
+          "standardTitle": "Kurulum, güncelleme ve dağıtım",
+          "standardEvidence": "Hedef platformda kurulum/güncelleme doğrulandı; uygulanmazsa gerekçesi yazıldı."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Mobil pilot geri bildirimi",
-          "summary": "Gerçek telefonlarda giriş, kayıt, paylaşım ve QR akışından gelen kritik sorunları gider."
+          "summary": "Gerçek telefonlarda giriş, kayıt, paylaşım ve QR akışından gelen kritik sorunları gider.",
+          "standardStepId": "DEVICE-DEVICE-PILOT",
+          "standardTitle": "Mobil pilot ve saha geri bildirimi",
+          "standardEvidence": "Hedef cihazlardan alınan kritik pilot sorunları kapatıldı."
         }
-      ]
+      ],
+      "standardStageId": "DEVICE",
+      "standardStageTitle": "Cihaz, Mobil ve PWA"
     },
     {
       "id": "release",
@@ -755,34 +860,54 @@
         {
           "phase": "Pilot öncesi",
           "title": "Değişmez aday ve birleşik test raporu",
-          "summary": "Tek adayın kaynak, derleme, tarayıcı ve test veritabanı kanıtlarını karşılaştır."
+          "summary": "Tek adayın kaynak, derleme, tarayıcı ve test veritabanı kanıtlarını karşılaştır.",
+          "standardStepId": "RELEASE-CANDIDATE",
+          "standardTitle": "Sabit yayın adayı ve test kanıtı",
+          "standardEvidence": "Kaynak, derleme ve test kanıtının aynı adaya ait olduğu doğrulandı."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Salt okunur geri dönüş provası",
-          "summary": "Önceki verinin okunabildiğini, açık sekmede yazmanın reddedildiğini ve kaydın değişmediğini doğrula."
+          "summary": "Önceki verinin okunabildiğini, açık sekmede yazmanın reddedildiğini ve kaydın değişmediğini doğrula.",
+          "standardStepId": "RELEASE-ROLLBACK",
+          "standardTitle": "Geri dönüş ve kurtarma provası",
+          "standardEvidence": "Geri dönüşte izin, veri ve önceki oturum davranışı korundu."
         },
         {
           "phase": "Pilot öncesi",
           "title": "Korumalı ortak test ve insan kabulü",
-          "summary": "Onaylı adayın tarayıcı, Auth ve veri zincirini ekipçe tamamla; kritik engel varsa yayın kararı verme."
+          "summary": "Onaylı adayın tarayıcı, Auth ve veri zincirini ekipçe tamamla; kritik engel varsa yayın kararı verme.",
+          "standardStepId": "RELEASE-STAGING",
+          "standardTitle": "Önizleme ve insan kabulü",
+          "standardEvidence": "Gerçeğe yakın ayrı ortamda kabul zinciri tamamlandı."
         },
         {
           "phase": "Yayın öncesi",
           "title": "Alan adı, TLS ve işletim hazırlığı",
-          "summary": "Canlı adres, şifreli trafik, izleme, destek ve geri dönüş sorumlularını test et."
+          "summary": "Canlı adres, şifreli trafik, izleme, destek ve geri dönüş sorumlularını test et.",
+          "standardStepId": "RELEASE-LAUNCH-OPS",
+          "standardTitle": "Canlı işletim, alan adı ve destek",
+          "standardEvidence": "Canlı adres/yayın kanalı, izleme, sorumlular ve destek yolu hazır."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Davetli pilot ve kontrollü genişleme",
-          "summary": "Sınırlı erişimle başla; hata, performans, güvenlik ve destek ölçütleri sağlanırsa erişimi adım adım genişlet."
+          "summary": "Sınırlı erişimle başla; hata, performans, güvenlik ve destek ölçütleri sağlanırsa erişimi adım adım genişlet.",
+          "standardStepId": "RELEASE-ROLLOUT",
+          "standardTitle": "Kademeli açılış ve durdurma eşikleri",
+          "standardEvidence": "Sınırlı pilot ölçüldü; büyütme ve durdurma sınırları uygulandı."
         },
         {
           "phase": "Kademeli açılış",
           "title": "Genel erişim kararı",
-          "summary": "Diğer alanların gerekli kabul kanıtları ve geri dönüş planı onaylanınca dünya çapında erişime geç; açık riskte yayınlama."
+          "summary": "Diğer alanların gerekli kabul kanıtları ve geri dönüş planı onaylanınca dünya çapında erişime geç; açık riskte yayınlama.",
+          "standardStepId": "RELEASE-GO",
+          "standardTitle": "Yayın onayı ve yayın sonrası kontrol",
+          "standardEvidence": "Tüm zorunlu kanıtlar, açık riskler ve yetkili yayın kararı kaydedildi."
         }
-      ]
+      ],
+      "standardStageId": "RELEASE",
+      "standardStageTitle": "Test, Yayın ve İşletim"
     }
   ],
   "timeline": [
