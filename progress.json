@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Korumalı önizleme · Bağlantı teyidi bekleniyor",
+    "title": "Korumalı üye provası tamamlandı",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "urun",
@@ -201,6 +201,24 @@
       ],
       "reports": [
         {
+          "title": "Ziyaretçi okuma sınırı",
+          "technicalTitle": "Public projection · Ziyaretçi okuma",
+          "group": "Görünürlük",
+          "date": "2026-12-19",
+          "level": "Yerel",
+          "plain": "Ziyaretçi yalnız açık düşünce metnini gördü; düşünce gizlenince erişim kalktı.",
+          "proof": "Yerel PostgreSQL ve sayfa modülü doğrulandı. Yönetilen ortam veya tarayıcı kabulü değil."
+        },
+        {
+          "title": "Çevreye özel erişim kuralı",
+          "technicalTitle": "Circle-only · Kabul edilmiş üyelik",
+          "group": "Görünürlük",
+          "date": "2026-12-19",
+          "level": "Yerel izin testi",
+          "plain": "Yalnız kabul edilmiş bağlantı erişebildi; iptal erişimi kesti.",
+          "proof": "Sentetik ilişkilerle yerel veritabanı kuralı geçti; gerçek davet ve üye ekranı ayrı."
+        },
+        {
           "title": "Yeni düşünce: özel başlangıç",
           "level": "Yerel",
           "change": "Yeni düşüncenin görünürlüğü varsayılan olarak Özel.",
@@ -350,10 +368,10 @@
         },
         {
           "id": "remote-connection",
-          "title": "Barındırılan uygulamadan güvenli bağlantı",
-          "state": "now",
-          "summary": "Önizlemeden şifreli bağlantı doğrulandı. Veritabanı oturumu için sağlayıcı teyidi bekleniyor.",
-          "technicalTitle": "Preview → PostgreSQL · Bağlantı kabulü"
+          "title": "İzole ortamda güvenli kayıt bağlantısı",
+          "state": "done",
+          "summary": "Korumalı uygulama, ayrı test veritabanıyla güvenli servis üzerinden özel portre kaydetti.",
+          "technicalTitle": "HTTPS → PostgreSQL · İzole bağlantı kabulü"
         },
         {
           "id": "recovery-data",
@@ -364,6 +382,15 @@
         }
       ],
       "reports": [
+        {
+          "title": "Güvenli kayıt bağlantısı",
+          "technicalTitle": "HTTPS → PostgreSQL · İzole yazma yolu",
+          "group": "Bağlantı ve kalıcılık",
+          "date": "2026-12-19",
+          "level": "Korumalı önizleme",
+          "plain": "Özel portre kaydedildi ve yeniden girişte geri geldi.",
+          "proof": "İzole test veritabanıyla gerçek üye akışı geçti; ortak ortama geçilmedi."
+        },
         {
           "title": "Şifreli yedek provası",
           "level": "Yerel",
@@ -487,15 +514,15 @@
         {
           "id": "protected-preview",
           "title": "Korumalı önizleme",
-          "state": "now",
-          "summary": "Şifreli bağlantı doğrulandı. Veritabanı oturumu ve ilk kayıt kabulü açık; test erişimi bekleme süresince duraklatıldı.",
+          "state": "done",
+          "summary": "Sentetik üyeyle giriş, özel ilk kayıt, yeniden giriş ve ikinci hesaba kapalı erişim doğrulandı.",
           "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
         },
         {
           "id": "rollback",
           "title": "Geri dönüş provası",
-          "state": "next",
-          "summary": "Salt okunur kurtarma ayrı önizleme adresinde prova edilecek.",
+          "state": "now",
+          "summary": "Çalışan adayda birleşik regresyon ve salt okunur geri dönüş provası tamamlanmadan ortak test sürümüne geçilmeyecek.",
           "technicalTitle": "Rollback rehearsal · Geri dönüş provası"
         },
         {
@@ -514,6 +541,15 @@
         }
       ],
       "reports": [
+        {
+          "title": "Özel ilk kayıt ve hesap izolasyonu",
+          "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş",
+          "group": "Korumalı önizleme ve kabul",
+          "date": "2026-12-19",
+          "level": "Korumalı önizleme",
+          "plain": "Bir test üyesi kendi özel portresini yeniden gördü; başka hesap göremedi.",
+          "proof": "Giriş, kayıt, yeniden girişte kalıcılık ve hesap izolasyonu aynı korumalı önizlemede doğrulandı."
+        },
         {
           "title": "Salt okunur kurtarma provası",
           "level": "Yerel",
@@ -549,14 +585,44 @@
   ],
   "timeline": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "category": "release",
       "state": "now",
+      "title": "Birleşik regresyon ve güvenli geri dönüş",
+      "summary": "Yeni adayın regresyon ve geri dönüş kanıtı açık.",
+      "next": "Aynı adayda birleşik testleri çalıştır; salt okunur geri dönüşte üyenin veriyi görüp yazamadığını doğrula. Ortak test sürümü henüz açılmadı."
+    },
+    {
+      "date": "2026-12-19",
+      "category": "release",
+      "state": "done",
+      "label": "Korumalı önizleme",
+      "title": "Korumalı önizleme · Üye uçtan uca provası",
+      "summary": "Giriş, özel kayıt, yeniden giriş ve hesap izolasyonu doğrulandı.",
+      "change": "İzole önizleme ayrı test veritabanından çalıştı.",
+      "proof": "İlk üye özel portresine yeniden girişten sonra ulaştı; ikinci sentetik hesap aynı kaydı göremedi.",
+      "next": "Bu prova ortak test sürümünü veya pilot yayını açmadı."
+    },
+    {
+      "date": "2026-12-19",
+      "category": "privacy",
+      "state": "done",
+      "label": "Yerel izin testi",
+      "title": "Public ve Circle-only · Okuma sınırları",
+      "summary": "Public ve Circle-only birbirinden ayrı yerel testlerle sınandı.",
+      "proof": "Public okuma yalnız açık metni gösterdi. Circle-only izin kuralında yalnız kabul edilmiş bağlantı erişebildi; iptal erişimi kesti.",
+      "next": "Circle davet akışı ve gerçek üye ekranı henüz doğrulanmadı."
+    },
+    {
+      "date": "2026-12-18",
+      "category": "release",
+      "state": "done",
       "title": "Korumalı önizleme ve bağlantı kabulü",
       "summary": "Şifreli bağlantı doğrulandı. Veritabanı oturumu açılmadı; kullanıcı akışı kabul edilmedi.",
       "change": "Korumalı önizleme ortak test ortamından ayrı tutuldu. İnceleme sürerken ayrı ortamın geçici yazma erişimi duraklatıldı.",
       "proof": "Şifreli bağlantı geçti. İlk kayıt, yeniden giriş ve gizlilik bu önizlemede henüz doğrulanmadı.",
-      "next": "Sağlayıcı teyidinden sonra yalnız ayrı ortamda ilk kayıt, yeniden giriş ve gizlilik kontrolü."
+      "next": "Bu ön kontrol, 19 Aralık’taki korumalı üye provasıyla ilerledi.",
+      "label": "Ön kontrol"
     },
     {
       "date": "2026-12-18",
@@ -577,7 +643,7 @@
       "summary": "Yerel uygulamadan gerçek bir test veritabanına yazdık ve sonucu yeniden girişte okuduk.",
       "change": "Şema ve erişim sınırları ayrı test ortamında kontrol edildi.",
       "proof": "Bir test hesabında tek özel portre kaldı; ikinci hesap göremedi.",
-      "next": "Korumalı önizlemenin aynı kabulü ayrı olarak geçmesi gerekiyor."
+      "next": "Korumalı önizlemenin ayrı kabulü 19 Aralık’ta kayda alındı."
     },
     {
       "date": "2026-12-17",
