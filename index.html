@@ -14,7 +14,7 @@ const frac=a=>{const done=a.filter(i=>i.state==='done').length;return{done,total
 const safeHour=s=>typeof s==='string'&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(s);
 const dateTime=(date,hour)=>safeHour(hour)?date+'T'+hour+':00+03:00':date;
 const phases=['Pilot öncesi','Yayın öncesi','Kademeli açılış','Kapsama bağlı'];
-const validRoadmap=r=>r===undefined||(Array.isArray(r)&&r.length>0&&r.every(v=>v&&phases.includes(v.phase)&&typeof v.title==='string'&&v.title.trim()&&typeof v.summary==='string'&&v.summary.trim()));
+const validRoadmap=r=>r===undefined||(Array.isArray(r)&&r.length>0&&r.every(v=>v&&phases.includes(v.phase)&&typeof v.title==='string'&&v.title.trim()&&typeof v.summary==='string'&&v.summary.trim()&&(v.standardStepId===undefined||/^[A-Z][A-Z0-9-]+$/.test(v.standardStepId)&&typeof v.standardTitle==='string'&&typeof v.standardEvidence==='string')));
 const reportLevels=['Yerel','CI','Ayrı test','Korumalı önizleme','Staging','Canlı','Karar','Tasarım'];
 const validReports=r=>r===undefined||(Array.isArray(r)&&r.every(v=>v&&typeof v.title==='string'&&reportLevels.includes(v.level)&&['change','proof','plain','technicalTitle','group'].every(k=>v[k]===undefined||typeof v[k]==='string')&&(v.date===undefined||isoDate(v.date))&&(v.hour===undefined||isoDate(v.date)&&safeHour(v.hour))));
 const isoDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s+'T00:00:00Z'));
@@ -125,7 +125,7 @@ function render(d){
  const upcoming=row=>{const entry=node('div'),title=node('strong',row.technicalTitle||row.title),desc=node('span',row.summary);entry.className='work-upcoming';title.className='record-title';desc.className='record-plain';entry.append(title,desc);return entry;};
  const futureButton=e('work-future');
  futureButton.hidden=!d.categories.some(category=>category.roadmap?.length);
- const futureRow=row=>{const box=node('details');box.className='work-record';const head=node('summary'),text=node('span'),arrow=node('span');text.className='record-main';text.append(node('strong',row.title));arrow.className='chevron';arrow.setAttribute('aria-hidden','true');head.append(text,arrow);box.append(head,node('p',row.summary));return box;};
+ const futureRow=row=>{const box=node('details');box.className='work-record';const head=node('summary'),text=node('span'),arrow=node('span');text.className='record-main';text.append(node('strong',row.title));arrow.className='chevron';arrow.setAttribute('aria-hidden','true');head.append(text,arrow);box.append(head,node('p',row.summary));if(row.standardStepId){const contract=node('dl');contract.className='proofs';for(const [key,value] of [['Rawmint standardı',row.standardTitle],['Kabul kanıtı',row.standardEvidence]]){const pair=node('div');pair.append(node('dt',key),node('dd',value));contract.append(pair);}box.append(contract);}return box;};
  let activeArea=0,workMode='done';
  const renderWork=()=>{
    const c=d.categories[activeArea];e('work-done').setAttribute('aria-pressed',String(workMode==='done'));e('work-open').setAttribute('aria-pressed',String(workMode==='open'));futureButton.setAttribute('aria-pressed',String(workMode==='future'));
