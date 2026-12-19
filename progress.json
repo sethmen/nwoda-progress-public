@@ -214,7 +214,7 @@
           "technicalTitle": "Circle-only · Kabul edilmiş üyelik",
           "group": "Görünürlük",
           "date": "2026-12-19",
-          "level": "Yerel izin testi",
+          "level": "Yerel",
           "plain": "Yalnız kabul edilmiş bağlantı erişebildi; iptal erişimi kesti.",
           "proof": "Sentetik ilişkilerle yerel veritabanı kuralı geçti; gerçek davet ve üye ekranı ayrı."
         },
@@ -590,7 +590,9 @@
       "state": "now",
       "title": "Birleşik regresyon ve güvenli geri dönüş",
       "summary": "Yeni adayın regresyon ve geri dönüş kanıtı açık.",
-      "next": "Aynı adayda birleşik testleri çalıştır; salt okunur geri dönüşte üyenin veriyi görüp yazamadığını doğrula. Ortak test sürümü henüz açılmadı."
+      "next": "Aynı adayda birleşik testleri çalıştır; salt okunur geri dönüşte üyenin veriyi görüp yazamadığını doğrula. Ortak test sürümü henüz açılmadı.",
+      "change": "Adayın önizleme kanıtı ile yayın onayı ayrı tutuluyor.",
+      "proof": "Üye provası geçti; birleşik regresyon ve geri dönüş kabulü açık."
     },
     {
       "date": "2026-12-19",
@@ -611,7 +613,8 @@
       "title": "Public ve Circle-only · Okuma sınırları",
       "summary": "Public ve Circle-only birbirinden ayrı yerel testlerle sınandı.",
       "proof": "Public okuma yalnız açık metni gösterdi. Circle-only izin kuralında yalnız kabul edilmiş bağlantı erişebildi; iptal erişimi kesti.",
-      "next": "Circle davet akışı ve gerçek üye ekranı henüz doğrulanmadı."
+      "next": "Circle davet akışı ve gerçek üye ekranı henüz doğrulanmadı.",
+      "change": "Açık düşünceler ve çevreye özel erişim ayrı kurallarla sınırlandı."
     },
     {
       "date": "2026-12-18",
