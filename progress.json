@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Korumalı üye provası tamamlandı",
+    "title": "Aynı sürümde tarayıcı kabulü",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "urun",
@@ -816,6 +816,16 @@
       ],
       "reports": [
         {
+          "title": "Sabit aday · Derleme ve kapalı mod",
+          "technicalTitle": "Next.js Build · Unbound Browser Smoke",
+          "group": "Derleme ve tarayıcı kabulü",
+          "date": "2026-12-20",
+          "hour": "03:50",
+          "level": "Yerel",
+          "plain": "Giriş ekranı iki boyutta açıldı; veri bağlantısı olmadan profil veya kayıt açılmadı.",
+          "proof": "177 çevrimdışı test, TypeScript, temiz derleme; 390/1440 kapalı mod kontrolü. Sentetik üye kabulü ve geri dönüş açık."
+        },
+        {
           "title": "Özel ilk kayıt ve hesap izolasyonu",
           "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş",
           "group": "Korumalı önizleme ve kabul",
@@ -912,14 +922,27 @@
   ],
   "timeline": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
+      "hour": "03:50",
       "category": "release",
       "state": "now",
-      "title": "Birleşik regresyon ve güvenli geri dönüş",
-      "summary": "Yeni adayın regresyon ve geri dönüş kanıtı açık.",
-      "next": "Aynı adayda birleşik testleri çalıştır; salt okunur geri dönüşte üyenin veriyi görüp yazamadığını doğrula. Ortak test sürümü henüz açılmadı.",
-      "change": "Adayın önizleme kanıtı ile yayın onayı ayrı tutuluyor.",
-      "proof": "Üye provası geçti; birleşik regresyon ve geri dönüş kabulü açık."
+      "title": "Sentetik üyeyle birleşik tarayıcı kabulü",
+      "summary": "Mobil ve geniş ekranda girişten kalıcı sonuca uzanan test hazırlanıyor.",
+      "change": "Kapalı mod tamamlandı; üye akışı ayrı.",
+      "proof": "Kayıt, tekrar deneme, yeniden giriş ve ikinci hesap gizliliği aynı sürümde birlikte doğrulanacak.",
+      "next": "Yerel test düzeneğini güncelle, sentetik iki üyeyle tam akışı çalıştır; güvenli geri dönüş ve yayın onayı açık."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "03:50",
+      "category": "release",
+      "state": "done",
+      "label": "Yerel Chromium",
+      "title": "Sabit aday · Derleme ve kapalı mod",
+      "summary": "Temiz derleme ve iki ekranda hedefe bağlı olmayan profil ve kayıt işlemlerinin kapalı kalması doğrulandı.",
+      "change": "Aynı uygulama sürümünde 177 çevrimdışı test, TypeScript ve Next.js derlemesi geçti.",
+      "proof": "390 ve 1440 px: giriş ekranı açıldı; veri hedefi bağlı değilken profil, ilk kayıt ve atlama istekleri reddedildi.",
+      "next": "Sentetik test hesabıyla tam kayıt zinciri ve korumalı geri dönüş ayrı doğrulanacak."
     },
     {
       "date": "2026-12-19",
@@ -1061,5 +1084,26 @@
       "hour": "19:57"
     }
   ],
-  "updatedHour": "17:24"
+  "strategyNotes": [
+    {
+      "group": "Strateji",
+      "title": "Bir iş, bir kullanıcı sonucu",
+      "summary": "NWODA’da aday, ortam, beklenen üye davranışı ve kanıt aynı iş kaydında. Yapay zekâ yeni rapor üretmek yerine açık kontrolü kapatmaya çalışır."
+    },
+    {
+      "group": "Performans",
+      "title": "Aynı kurulum engelini tekrarlama",
+      "summary": "Eksik bağımlılık kopyası yerine temiz Linux ortamında kilit dosyasından kurulum yaptık. Derlemeyi tamamladık; tekrarlanan kurulum hatasını ürün hatası saymadık."
+    },
+    {
+      "group": "Güvenlik",
+      "title": "İnsan onayını otomasyona devretme",
+      "summary": "Otomatik kontroller kanıt hazırlar. Gerçek katılımcı öncesi kritik kimlik ve veri erişimi için insan uzman incelemesi ayrı bir adımdır; henüz tamamlanmadı."
+    },
+    {
+      "group": "Tasarım",
+      "title": "Prototip görsel referanstır",
+      "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
+    }
+  ]
 }
