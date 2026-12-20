@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Özel portre pilotu: korumalı prova",
+    "title": "Özel portre pilotu: güvenli geri dönüş",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-20T05:54:26Z",
+  "updated": "2026-12-20T06:21:07.172Z",
   "categories": [
     {
       "id": "urun",
@@ -799,7 +799,7 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "done",
-          "summary": "Önceki izole üye provası geçti. Güncel korumalı aday açılıyor; bu aday için kayıt provası ayrı ve henüz tamamlanmadı.",
+          "summary": "Sentetik giriş, ilk özel kayıt, yeniden giriş, ikinci hesabın ayrımı ve Atla korumalı önizlemede geçti. Ortak staging ayrı.",
           "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
         },
         {
@@ -825,6 +825,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Private kayıt · Korumalı üye kabulü",
+          "technicalTitle": "Hosted acceptance · Private Save, re-login, isolation",
+          "group": "Korumalı üye kabulü",
+          "date": "2026-12-20",
+          "hour": "09:18",
+          "plain": "İki sentetik hesapla ilk kayıt, kalıcılık ve hesap ayrımı doğrulandı.",
+          "level": "Korumalı önizleme",
+          "proof": "Test yazıcısı otomatik kapandı. Geçici ayarlar kaldırıldı ve açık veritabanı bağlantısı kalmadı."
+        },
         {
           "title": "Private pilot · Birleşik regresyon",
           "technicalTitle": "Private pilot · Birleşik regresyon",
@@ -954,6 +964,18 @@
   "timeline": [
     {
       "date": "2026-12-20",
+      "hour": "09:18",
+      "category": "release",
+      "state": "done",
+      "label": "Korumalı önizleme",
+      "title": "Private kayıt · Korumalı üye kabulü",
+      "summary": "İki sentetik hesapla ilk kayıt, kalıcılık ve hesap ayrımı doğrulandı.",
+      "change": "Bir üye özel düşüncesini kaydetti ve yeniden girişte gördü. Diğer üye düşünceyi göremedi; Atla sonrası alanı boş kaldı.",
+      "proof": "Test yazıcısı otomatik kapandı. Geçici ayarlar kaldırıldı ve açık veritabanı bağlantısı kalmadı.",
+      "next": "Ortak staging’den önce aynı korumalı adreste salt okunur geri dönüş provası."
+    },
+    {
+      "date": "2026-12-20",
       "hour": "08:15",
       "category": "release",
       "state": "done",
@@ -968,13 +990,13 @@
       "date": "2026-12-20",
       "hour": "07:43",
       "category": "privacy",
-      "state": "now",
+      "state": "done",
       "label": "Korumalı önizleme",
       "title": "Davet dışı kayıt kapalı",
       "summary": "Giriş ekranı hazır. Yeni üye kaydı test ortamında kapalı.",
       "change": "Önizleme yalnız yetkili erişime açık.",
       "proof": "Kayıt ayarı yeniden kontrol edildi. Bu adayda barındırılan ilk kayıt henüz doğrulanmadı.",
-      "next": "Geçici yazma erişiminin otomatik kapanışını doğrula, sonra sentetik hesaplarla prova yap."
+      "next": "Korumalı üye provası ayrı bir kayıt olarak tamamlandı."
     },
     {
       "date": "2026-12-20",
