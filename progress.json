@@ -3,7 +3,7 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Ortak staging hazırlığı",
+    "title": "Korumalı staging provası tamamlandı",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
@@ -815,15 +815,15 @@
         {
           "id": "rollback",
           "title": "Geri dönüş provası",
-          "state": "now",
-          "summary": "Açık sekmede salt okunur geri dönüş korumalı önizlemede geçti. Ortak ortam için karşılığı henüz kabul edilmedi.",
+          "state": "done",
+          "summary": "Ortak korumalı adreste açık sekmeden Kaydet reddedildi; yenilemede önceki özel portre aynı kaldı.",
           "technicalTitle": "Rollback rehearsal · Geri dönüş provası"
         },
         {
           "id": "shared-staging",
           "title": "Ortak test sürümü",
-          "state": "next",
-          "summary": "Ayrı hedefe bağlı aday ve iki sentetik hesapla erişim sınırı hazırlanıyor; ortak geçiş henüz yapılmadı.",
+          "state": "now",
+          "summary": "İki sentetik hesapla ilk özel kayıt ve güvenli geri dönüş geçti. Birleşik regresyon ve yazılabilir adayın son kabulü sürüyor.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -835,6 +835,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Korumalı staging · Aynı sekmede güvenli geri dönüş",
+          "technicalTitle": "Shared staging rollback · Açık sekmede Kaydet reddi",
+          "group": "Geri dönüş",
+          "date": "2026-12-20",
+          "hour": "15:08",
+          "plain": "Sürüm değişirken açık kalan sekmede yeni taslak kaydedilmedi; mevcut özel portre korundu.",
+          "level": "Staging",
+          "proof": "Aynı Chrome sekmesinde kayıt reddi ve yenileme sonrası mevcut portre görüldü. Yalnız sentetik hesaplar kullanıldı; ortam gerçek üyelere açılmadı."
+        },
         {
           "title": "Aynı adreste salt okunur geri dönüş",
           "technicalTitle": "Preview rollback · Açık sekmeden kayıt reddi",
@@ -984,10 +994,34 @@
   "timeline": [
     {
       "date": "2026-12-20",
-      "hour": "11:43",
+      "hour": "15:10",
       "category": "release",
       "state": "now",
-      "label": "Hazırlık",
+      "label": "Kabul turu",
+      "title": "Birleşik regresyon turu",
+      "summary": "Kayıt, oturum, gizlilik ve geri dönüş kanıtları birlikte değerlendiriliyor.",
+      "change": "Yeni bir pilot açılışı yapılmadı.",
+      "proof": "Korumalı staging provası tamamlandı. Birleşik regresyonun yeni turu henüz sonuçlanmadı.",
+      "next": "Birleşik regresyonu ve yazılabilir adayın son kabulünü tamamla."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "15:08",
+      "category": "release",
+      "state": "done",
+      "label": "Korumalı staging",
+      "title": "Açık sekmede güvenli geri dönüş",
+      "summary": "İlk özel kayıt, hesap ayrımı ve salt okunur sürüme dönüş korumalı provada doğrulandı.",
+      "change": "Geri dönüşten önce açılmış sekmedeki yeni taslak kaydedilmedi. Önceki özel düşünce yerinde kaldı.",
+      "proof": "Aynı Chrome sekmesinde kayıt reddedildi; yenilemede eski portre açıldı ve test verisi değişmedi.",
+      "next": "Ortam salt okunur. Gerçek üyelere veya beta katılımcılarına açılmadı."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "11:43",
+      "category": "release",
+      "state": "done",
+      "label": "Hazırlık doğrulandı",
       "title": "Ortak staging · Hedef ve test hesabı ayrımı",
       "summary": "Korumalı önizleme geçti. Ortak test sürümü, ayrı hedef ve erişim denetimleriyle hazırlanıyor.",
       "change": "Yeni kabul önce yalnız iki sentetik hesapla yapılacak; gerçek üye erişimi açılmayacak.",
@@ -1240,5 +1274,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "11:43"
+  "updatedHour": "15:10"
 }
