@@ -154,6 +154,16 @@
       ],
       "reports": [
         {
+          "title": "My Space başlığı · V30 uyum farkı",
+          "technicalTitle": "V30-UX-01 · Görsel uyum",
+          "group": "Ekran karşılaştırması",
+          "date": "2026-12-20",
+          "hour": "15:48",
+          "plain": "İlk karşılaştırmada My Space başlığının V30’a uymadığı mobil ve masaüstünde doğrulandı.",
+          "level": "Tasarım",
+          "proof": "İki ekran boyutunda mevcut geniş kapak ile V30’un kompakt kartı ayrışıyor."
+        },
+        {
           "title": "Düzenlemede 180 karakter uyumu",
           "level": "CI",
           "change": "Düzenleyici ve kayıt doğrulaması aynı 180 görünür karakter sınırına bağlandı.",
@@ -1004,6 +1014,18 @@
   "timeline": [
     {
       "date": "2026-12-20",
+      "hour": "15:48",
+      "category": "frontend",
+      "state": "done",
+      "label": "Görsel inceleme",
+      "title": "V30 ekran denetimi başladı",
+      "summary": "İlk karşılaştırmada My Space başlığının V30’a uymadığı mobil ve masaüstünde doğrulandı.",
+      "change": "Güncel tasarım ile yerel üye ekranı karşılaştırıldı; uygulama yayımlanmadı.",
+      "proof": "İki ekran boyutunda mevcut geniş kapak ile V30’un kompakt kartı ayrışıyor.",
+      "next": "İlk uyarlama yalnız My Space başlık kartını kapsayacak."
+    },
+    {
+      "date": "2026-12-20",
       "hour": "15:35",
       "category": "release",
       "state": "now",
@@ -1296,5 +1318,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "15:35"
+  "updatedHour": "15:48"
 }
