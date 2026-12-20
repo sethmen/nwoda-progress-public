@@ -3,7 +3,7 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Özel portre pilotu: güvenli geri dönüş",
+    "title": "Ortak staging hazırlığı",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
@@ -288,6 +288,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Salt okunur modda özel geçmiş ve erişim sınırları",
+          "technicalTitle": "Private-first recovery · 390/1440 Chromium",
+          "group": "Korumalı pilot",
+          "date": "2026-12-20",
+          "hour": "11:40",
+          "plain": "Üye kendi geçmişini okuyor; Public, Circle, Discover ve QR kapalı.",
+          "level": "Yerel",
+          "proof": "İki ekran genişliğinde erişim ve geçmiş doğrulandı; yayın yapılmadı."
+        },
         {
           "title": "Davet dışı kayıt kapalı",
           "technicalTitle": "Davet dışı kayıt kapalı",
@@ -806,14 +816,14 @@
           "id": "rollback",
           "title": "Geri dönüş provası",
           "state": "now",
-          "summary": "Çalışan adayda birleşik regresyon ve salt okunur geri dönüş provası tamamlanmadan ortak test sürümüne geçilmeyecek.",
+          "summary": "Açık sekmede salt okunur geri dönüş korumalı önizlemede geçti. Ortak ortam için karşılığı henüz kabul edilmedi.",
           "technicalTitle": "Rollback rehearsal · Geri dönüş provası"
         },
         {
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "next",
-          "summary": "Kabul tamamlandığında ortak test sürümüne geçiş değerlendirilecek.",
+          "summary": "Ayrı hedefe bağlı aday ve iki sentetik hesapla erişim sınırı hazırlanıyor; ortak geçiş henüz yapılmadı.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -825,6 +835,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Aynı adreste salt okunur geri dönüş",
+          "technicalTitle": "Preview rollback · Açık sekmeden kayıt reddi",
+          "group": "Geri dönüş",
+          "date": "2026-12-20",
+          "hour": "11:16",
+          "plain": "Eski sekmede kayıt engellendi; yenilemede mevcut özel düşünce yerindeydi.",
+          "level": "Korumalı önizleme",
+          "proof": "Chrome’da aynı oturumla tek POST 403 aldı; veritabanı kayıtları değişmedi. Ortak staging ayrı."
+        },
         {
           "title": "Private kayıt · Korumalı üye kabulü",
           "technicalTitle": "Hosted acceptance · Private Save, re-login, isolation",
@@ -964,14 +984,39 @@
   "timeline": [
     {
       "date": "2026-12-20",
-      "hour": "09:22",
+      "hour": "11:43",
       "category": "release",
       "state": "now",
+      "label": "Hazırlık",
+      "title": "Ortak staging · Hedef ve test hesabı ayrımı",
+      "summary": "Korumalı önizleme geçti. Ortak test sürümü, ayrı hedef ve erişim denetimleriyle hazırlanıyor.",
+      "change": "Yeni kabul önce yalnız iki sentetik hesapla yapılacak; gerçek üye erişimi açılmayacak.",
+      "proof": "Korumalı geri dönüş ve yerel gizlilik kontrolleri doğrulandı. Ortak staging henüz açılmadı.",
+      "next": "Yalnız test hesaplarına açık adayla ortak ortam kabulünü ve geri dönüşü doğrula."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "11:40",
+      "category": "privacy",
+      "state": "done",
+      "label": "Yerel",
+      "title": "Private-first kurtarma · Mobil ve masaüstü",
+      "summary": "Salt okunur adayda özel portre ve geçmiş görüldü; paylaşım ve keşif kapalı kaldı.",
+      "change": "Üye kendi eski ve yeni portrelerini okuyabildi. Public profil, Circle, Discover ve QR açık bırakılmadı.",
+      "proof": "390 ve 1440 piksel Chromium koşuları ve 13 yerel regresyon kontrolü geçti. Bu aday dağıtılmadı.",
+      "next": "Ortak prova için yalnız iki sentetik hesabı kabul eden sınır hazırlanıyor."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "11:16",
+      "category": "release",
+      "state": "done",
       "title": "Korumalı geri dönüş · Aynı adres",
-      "summary": "Güncel korumalı üye provası geçti. Geçişten önce güvenli geri dönüş ayrı doğrulanacak.",
-      "change": "Salt okunur seçenek aynı adreste deneniyor.",
-      "proof": "Yerel geri dönüş geçti; korumalı çevrimiçi geri dönüş henüz doğrulanmadı.",
-      "next": "Özel kayıt korunmalı, açık düzenleyici yazamamalı. Sonra ortak staging."
+      "summary": "Gerçek tarayıcıda sürüm değişti; eski sekme yazamadı, mevcut özel düşünce korundu.",
+      "change": "Aynı adres ve oturum kullanıldı. Üye «Kaydedilmedi» uyarısını gördü ve yenileyince mevcut portresine döndü.",
+      "proof": "Tek kayıt denemesi 403 ile reddedildi. Test verisi değişmedi. Ortak staging’e dağıtım yapılmadı.",
+      "next": "Ortak test ortamına özel aday ve geri dönüş sürümü hazırlanıyor.",
+      "label": "Korumalı önizleme"
     },
     {
       "date": "2026-12-20",
@@ -1195,5 +1240,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "09:40"
+  "updatedHour": "11:43"
 }
