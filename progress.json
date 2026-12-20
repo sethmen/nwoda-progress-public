@@ -154,6 +154,16 @@
       ],
       "reports": [
         {
+          "title": "My Space başlık kartı · Yerel kabul",
+          "technicalTitle": "V30-UX-01 · Başlık yerel kabulü",
+          "group": "Ekran karşılaştırması",
+          "date": "2026-12-20",
+          "hour": "16:47",
+          "plain": "Kompakt kart, sağda yuvarlak avatar ve mevcut portre akışı mobil ve masaüstünde doğrulandı.",
+          "level": "Yerel",
+          "proof": "390 ve 1440 px tarayıcı koşusu, TypeScript ve 184 otomatik test geçti."
+        },
+        {
           "title": "My Space başlığı · V30 uyum farkı",
           "technicalTitle": "V30-UX-01 · Görsel uyum",
           "group": "Ekran karşılaştırması",
@@ -1014,6 +1024,18 @@
   "timeline": [
     {
       "date": "2026-12-20",
+      "hour": "16:47",
+      "category": "frontend",
+      "state": "done",
+      "label": "Yerel kabul",
+      "title": "My Space başlığı V30’a uyarlandı",
+      "summary": "Kompakt kart, sağda yuvarlak avatar ve mevcut portre akışı mobil ve masaüstünde doğrulandı.",
+      "change": "Yalnız üye başlık kartı yerelde değişti. Üye paylaşım ve erişim sınırları korundu.",
+      "proof": "390 ve 1440 px tarayıcı koşusu, TypeScript ve 184 otomatik test geçti.",
+      "next": "Sıradaki görsel dilim Timeline portre yerleşimi. Ortak staging güncellenmedi."
+    },
+    {
+      "date": "2026-12-20",
       "hour": "15:54",
       "category": "frontend",
       "state": "done",
@@ -1318,5 +1340,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "15:54"
+  "updatedHour": "16:47"
 }
