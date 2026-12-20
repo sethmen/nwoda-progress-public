@@ -1014,15 +1014,15 @@
   "timeline": [
     {
       "date": "2026-12-20",
-      "hour": "15:48",
+      "hour": "15:54",
       "category": "frontend",
       "state": "done",
       "label": "Görsel inceleme",
-      "title": "V30 ekran denetimi başladı",
-      "summary": "İlk karşılaştırmada My Space başlığının V30’a uymadığı mobil ve masaüstünde doğrulandı.",
-      "change": "Güncel tasarım ile yerel üye ekranı karşılaştırıldı; uygulama yayımlanmadı.",
-      "proof": "İki ekran boyutunda mevcut geniş kapak ile V30’un kompakt kartı ayrışıyor.",
-      "next": "İlk uyarlama yalnız My Space başlık kartını kapsayacak."
+      "title": "V30 ekran denetimi tamamlandı",
+      "summary": "Mobil ve masaüstü karşılaştırıldı. My Space başlığı ilk uyarlama; kapalı özellikler açılmadı.",
+      "change": "Görsel farklar ve pilotun kapalı tuttuğu akışlar ayrı kaydedildi. Uygulama sürümü değişmedi.",
+      "proof": "390 ve 1440 px tarayıcı incelemesinde başlık, portre, giriş ve diğer ilgili ekranlar ayrı değerlendirildi.",
+      "next": "Sıradaki dar iş My Space başlık kartı."
     },
     {
       "date": "2026-12-20",
@@ -1318,5 +1318,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "15:48"
+  "updatedHour": "15:54"
 }
