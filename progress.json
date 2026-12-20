@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Özel portre pilotu ve My Space",
+    "title": "Özel portre pilotu: korumalı prova",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-20T04:01:00Z",
+  "updated": "2026-12-20T05:54:26Z",
   "categories": [
     {
       "id": "urun",
@@ -288,6 +288,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Davet dışı kayıt kapalı",
+          "technicalTitle": "Davet dışı kayıt kapalı",
+          "group": "Korumalı pilot",
+          "date": "2026-12-20",
+          "hour": "07:43",
+          "plain": "Giriş ekranı hazır. Yeni üye kaydı test ortamında kapalı.",
+          "level": "Korumalı önizleme",
+          "proof": "Kayıt ayarı yeniden kontrol edildi. Bu adayda barındırılan ilk kayıt henüz doğrulanmadı."
+        },
         {
           "title": "Ziyaretçi okuma sınırı",
           "technicalTitle": "Public projection · Ziyaretçi okuma",
@@ -789,7 +799,7 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "done",
-          "summary": "Sentetik üyeyle giriş, özel ilk kayıt, yeniden giriş ve ikinci hesaba kapalı erişim doğrulandı.",
+          "summary": "Önceki izole üye provası geçti. Güncel korumalı aday açılıyor; bu aday için kayıt provası ayrı ve henüz tamamlanmadı.",
           "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
         },
         {
@@ -815,6 +825,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Private pilot · Birleşik regresyon",
+          "technicalTitle": "Private pilot · Birleşik regresyon",
+          "group": "Yerel regresyon",
+          "date": "2026-12-20",
+          "hour": "08:15",
+          "plain": "179 otomatik test, derleme ve 390/1440 px tarayıcı koşuları geçti.",
+          "level": "Yerel kabul",
+          "proof": "Ayrı sentetik hesaplar kullanıldı. Açık paylaşım ve Circle değişiklikleri reddedildi; Discover kapalı kaldı."
+        },
         {
           "title": "Özel portre pilotu · Yerel kabul",
           "technicalTitle": "Private-only Pilot · Browser E2E",
@@ -934,13 +954,37 @@
   "timeline": [
     {
       "date": "2026-12-20",
-      "category": "frontend",
+      "hour": "08:15",
+      "category": "release",
+      "state": "done",
+      "label": "Yerel kabul",
+      "title": "Private pilot · Birleşik regresyon",
+      "summary": "179 otomatik test, derleme ve 390/1440 px tarayıcı koşuları geçti.",
+      "change": "Özel ilk kayıt, tekrar girişte kalıcılık, geçmiş ve Atla akışı aynı adayda yeniden sınandı.",
+      "proof": "Ayrı sentetik hesaplar kullanıldı. Açık paylaşım ve Circle değişiklikleri reddedildi; Discover kapalı kaldı.",
+      "next": "Sonuç yerel. Sonraki adım korumalı önizlemede üye akışını doğrulamak."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "07:43",
+      "category": "privacy",
       "state": "now",
+      "label": "Korumalı önizleme",
+      "title": "Davet dışı kayıt kapalı",
+      "summary": "Giriş ekranı hazır. Yeni üye kaydı test ortamında kapalı.",
+      "change": "Önizleme yalnız yetkili erişime açık.",
+      "proof": "Kayıt ayarı yeniden kontrol edildi. Bu adayda barındırılan ilk kayıt henüz doğrulanmadı.",
+      "next": "Geçici yazma erişiminin otomatik kapanışını doğrula, sonra sentetik hesaplarla prova yap."
+    },
+    {
+      "date": "2026-12-20",
+      "category": "frontend",
+      "state": "next",
       "title": "My Space görsel eşleştirmesi",
-      "summary": "Pilotun üye ekranı güncel tasarım referansına göre uyarlanıyor.",
-      "change": "İlk odak My Space başlığı; özel portre davranışı korunuyor.",
-      "proof": "Özel kayıt ve hesap izolasyonu yerel adayda doğrulandı. Görsel kabul açık.",
-      "next": "Başlığı mobil ve masaüstünde karşılaştır; korumalı prova yayın kabulünden ayrı."
+      "summary": "My Space görsel çalışması, özel kayıt zinciri doğrulanana dek beklemede.",
+      "change": "İlk görsel adım, mevcut portre davranışını değiştirmeden başlığı iyileştirmek.",
+      "proof": "Görsel kabul henüz yapılmadı.",
+      "next": "Kayıt zincirinden sonra başlığı mobil ve masaüstünde karşılaştır."
     },
     {
       "date": "2026-12-20",
