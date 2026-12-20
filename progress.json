@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Aynı sürümde tarayıcı kabulü",
+    "title": "Özel portre pilotu ve My Space",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-20T04:01:00Z",
   "categories": [
     {
       "id": "urun",
@@ -816,6 +816,17 @@
       ],
       "reports": [
         {
+          "title": "Özel portre pilotu · Yerel kabul",
+          "technicalTitle": "Private-only Pilot · Browser E2E",
+          "group": "Üye akışı ve kapsam kabulü",
+          "date": "2026-12-20",
+          "hour": "06:30",
+          "level": "Yerel",
+          "plain": "Üye özel düşüncesini kaydedip tekrar görebildi; ikinci test hesabı kaydı göremedi.",
+          "change": "Pilot adayında paylaşım, Circle ve Discover kapalı tutuldu; özel kayıt ve geçmiş korundu.",
+          "proof": "Mobil ve masaüstü tarayıcıda sentetik hesaplarla doğrulandı. Korumalı önizleme ve yayın onayı ayrı."
+        },
+        {
           "title": "Sabit aday · Derleme ve kapalı mod",
           "technicalTitle": "Next.js Build · Unbound Browser Smoke",
           "group": "Derleme ve tarayıcı kabulü",
@@ -923,14 +934,13 @@
   "timeline": [
     {
       "date": "2026-12-20",
-      "hour": "03:50",
-      "category": "release",
+      "category": "frontend",
       "state": "now",
-      "title": "Sentetik üyeyle birleşik tarayıcı kabulü",
-      "summary": "Mobil ve geniş ekranda girişten kalıcı sonuca uzanan test hazırlanıyor.",
-      "change": "Kapalı mod tamamlandı; üye akışı ayrı.",
-      "proof": "Kayıt, tekrar deneme, yeniden giriş ve ikinci hesap gizliliği aynı sürümde birlikte doğrulanacak.",
-      "next": "Yerel test düzeneğini güncelle, sentetik iki üyeyle tam akışı çalıştır; güvenli geri dönüş ve yayın onayı açık."
+      "title": "My Space görsel eşleştirmesi",
+      "summary": "Pilotun üye ekranı güncel tasarım referansına göre uyarlanıyor.",
+      "change": "İlk odak My Space başlığı; özel portre davranışı korunuyor.",
+      "proof": "Özel kayıt ve hesap izolasyonu yerel adayda doğrulandı. Görsel kabul açık.",
+      "next": "Başlığı mobil ve masaüstünde karşılaştır; korumalı prova yayın kabulünden ayrı."
     },
     {
       "date": "2026-12-20",
