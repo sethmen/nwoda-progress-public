@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-20T06:21:07.172Z",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "urun",
@@ -842,7 +842,7 @@
           "date": "2026-12-20",
           "hour": "08:15",
           "plain": "179 otomatik test, derleme ve 390/1440 px tarayıcı koşuları geçti.",
-          "level": "Yerel kabul",
+          "level": "Yerel",
           "proof": "Ayrı sentetik hesaplar kullanıldı. Açık paylaşım ve Circle değişiklikleri reddedildi; Discover kapalı kaldı."
         },
         {
@@ -964,6 +964,17 @@
   "timeline": [
     {
       "date": "2026-12-20",
+      "hour": "09:22",
+      "category": "release",
+      "state": "now",
+      "title": "Korumalı geri dönüş · Aynı adres",
+      "summary": "Güncel korumalı üye provası geçti. Geçişten önce güvenli geri dönüş ayrı doğrulanacak.",
+      "change": "Salt okunur seçenek aynı adreste deneniyor.",
+      "proof": "Yerel geri dönüş geçti; korumalı çevrimiçi geri dönüş henüz doğrulanmadı.",
+      "next": "Özel kayıt korunmalı, açık düzenleyici yazamamalı. Sonra ortak staging."
+    },
+    {
+      "date": "2026-12-20",
       "hour": "09:18",
       "category": "release",
       "state": "done",
@@ -1001,12 +1012,14 @@
     {
       "date": "2026-12-20",
       "category": "frontend",
-      "state": "next",
+      "state": "done",
       "title": "My Space görsel eşleştirmesi",
-      "summary": "My Space görsel çalışması, özel kayıt zinciri doğrulanana dek beklemede.",
-      "change": "İlk görsel adım, mevcut portre davranışını değiştirmeden başlığı iyileştirmek.",
-      "proof": "Görsel kabul henüz yapılmadı.",
-      "next": "Kayıt zincirinden sonra başlığı mobil ve masaüstünde karşılaştır."
+      "summary": "My Space başlığı mobil ve masaüstünde V30 HTML ile ayrı ayrı karşılaştırıldı.",
+      "change": "Mobil görünüm seçilen referansla doğrulandı; masaüstü aynı HTML’den karşılaştırıldı.",
+      "proof": "Başlık yerel adayda doğrulandı. Çalışan uygulama veya ortak staging değişmedi.",
+      "next": "Görsel aday ayrı. Ortak staging için korumalı geri dönüş açık.",
+      "hour": "09:22",
+      "label": "Yerel"
     },
     {
       "date": "2026-12-20",
@@ -1181,5 +1194,6 @@
       "title": "Prototip görsel referanstır",
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
-  ]
+  ],
+  "updatedHour": "09:40"
 }
