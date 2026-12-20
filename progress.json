@@ -823,7 +823,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "İki sentetik hesapla ilk özel kayıt ve güvenli geri dönüş geçti. Birleşik regresyon ve yazılabilir adayın son kabulü sürüyor.",
+          "summary": "Birleşik yerel regresyon geçti. Yazılabilir ortak sürüm için barındırılan son kabul ve insan incelemesi açık.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -835,6 +835,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Birleşik NWODA regresyonu",
+          "technicalTitle": "Private-first regresyon · Mobil ve masaüstü",
+          "group": "Yerel kabul",
+          "date": "2026-12-20",
+          "hour": "15:35",
+          "plain": "Kayıt, Atla, yeniden giriş, hesap ayrımı ve geçmişin korunması mobilde ve masaüstünde doğrulandı.",
+          "level": "Yerel",
+          "proof": "Temiz test ortamı ve iki sentetik hesapla Chromium koşuları geçti; gerçek üyeler ve yazılabilir staging ayrı."
+        },
         {
           "title": "Korumalı staging · Aynı sekmede güvenli geri dönüş",
           "technicalTitle": "Shared staging rollback · Açık sekmede Kaydet reddi",
@@ -994,15 +1004,27 @@
   "timeline": [
     {
       "date": "2026-12-20",
-      "hour": "15:10",
+      "hour": "15:35",
       "category": "release",
       "state": "now",
-      "label": "Kabul turu",
-      "title": "Birleşik regresyon turu",
-      "summary": "Kayıt, oturum, gizlilik ve geri dönüş kanıtları birlikte değerlendiriliyor.",
-      "change": "Yeni bir pilot açılışı yapılmadı.",
-      "proof": "Korumalı staging provası tamamlandı. Birleşik regresyonun yeni turu henüz sonuçlanmadı.",
-      "next": "Birleşik regresyonu ve yazılabilir adayın son kabulünü tamamla."
+      "label": "Hazırlık",
+      "title": "Yazılabilir staging adayının kabulü",
+      "summary": "Birleşik yerel test geçti. Gerçek üyelere açılmadan önce yazılabilir aday ayrıca doğrulanacak.",
+      "change": "Ortak korumalı ortam salt okunur kalıyor.",
+      "proof": "Yazılabilir ortak sürüm ve gerçek üyelerle beta henüz kabul edilmedi.",
+      "next": "Yazılabilir adayın kabulünü ve kritik erişim kurallarının insan uzman incelemesini tamamla."
+    },
+    {
+      "date": "2026-12-20",
+      "hour": "15:35",
+      "category": "release",
+      "state": "done",
+      "label": "Yerel kabul",
+      "title": "Birleşik yerel regresyon tamamlandı",
+      "summary": "İlk özel kayıt, yeniden giriş, hesap ayrımı, Atla ve geçmişin korunması mobil ve masaüstünde geçti.",
+      "change": "Salt okunur kayıt reddi artık ağ hatası gibi gösterilmiyor. Düzeltme henüz dağıtılmadı.",
+      "proof": "Temiz test ortamında 390 ve 1440 piksel Chromium koşuları başarılı oldu. Yalnız sentetik hesaplar kullanıldı.",
+      "next": "Yazılabilir staging adayının kabulü ve insan uzman incelemesi açık."
     },
     {
       "date": "2026-12-20",
@@ -1274,5 +1296,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "15:10"
+  "updatedHour": "15:35"
 }
