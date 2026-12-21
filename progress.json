@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Korumalı staging provası tamamlandı",
+    "title": "V30 özel portre MVP’si hazırlanıyor",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "categories": [
     {
       "id": "urun",
@@ -308,6 +308,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "V30 hesap akışı · Mobil ve masaüstü",
+          "technicalTitle": "Kayıt, e-posta doğrulama ve parola yenileme",
+          "group": "Hesap erişimi",
+          "date": "2026-12-21",
+          "hour": "02:00",
+          "plain": "Aynı V30 sürümünde yeni test hesabı yerelde kaydoldu ve yeni parolasıyla yeniden giriş yaptı.",
+          "level": "Yerel",
+          "proof": "Mobil ve masaüstü tarayıcıda doğrulandı. Özel portre kaydı bu hesap testinin parçası değildi."
+        },
         {
           "title": "Salt okunur modda özel geçmiş ve erişim sınırları",
           "technicalTitle": "Private-first recovery · 390/1440 Chromium",
@@ -1047,16 +1057,16 @@
       "next": "Sıradaki dar iş My Space başlık kartı."
     },
     {
-      "date": "2026-12-20",
-      "hour": "15:35",
+      "date": "2026-12-21",
+      "hour": "06:20",
       "category": "release",
       "state": "now",
       "label": "Hazırlık",
-      "title": "Yazılabilir staging adayının kabulü",
-      "summary": "Birleşik yerel test geçti. Gerçek üyelere açılmadan önce yazılabilir aday ayrıca doğrulanacak.",
-      "change": "Ortak korumalı ortam salt okunur kalıyor.",
-      "proof": "Yazılabilir ortak sürüm ve gerçek üyelerle beta henüz kabul edilmedi.",
-      "next": "Yazılabilir adayın kabulünü ve kritik erişim kurallarının insan uzman incelemesini tamamla."
+      "title": "Korumalı üye akışı hazırlanıyor",
+      "summary": "V30 ana ekranı korumalı önizlemede görüldü. Hesap ve özel portre işlemleri yerelde ayrı doğrulandı.",
+      "change": "Görsel önizlemede üyelik ve portre kaydı kapalı.",
+      "proof": "Bu, aynı ortamda tamamlanmış üye testi veya yayına açılış değildir.",
+      "next": "Tek ortamda kayıt, özel portre ve parola yenileme sonrası geçmişe dönüşü doğrula."
     },
     {
       "date": "2026-12-20",
@@ -1340,5 +1350,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "16:47"
+  "updatedHour": "07:00"
 }
