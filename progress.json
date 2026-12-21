@@ -1045,6 +1045,17 @@
       "next": "Ortak staging ve canlı değişmedi. Son teslim için geri dönüş ve gizlilik incelemesi açık."
     },
     {
+      "date": "2026-12-21",
+      "hour": "15:45",
+      "category": "release",
+      "state": "now",
+      "title": "Son teslim kontrolleri bekliyor",
+      "summary": "Korumalı V30 üye akışı geçti. Ortak staging ve canlı henüz açılmadı.",
+      "change": "Son birleşik tarayıcı provası tamamlandı; yayın kapısı değişmedi.",
+      "proof": "İki sentetik üyelikte test yapıldı; önceki portre korundu ve geçici kaynaklar kaldırıldı.",
+      "next": "Adayın geri dönüşünü ve kritik gizlilik kontrollerini doğrula; yayın için ayrı karar ver."
+    },
+    {
       "date": "2026-12-20",
       "hour": "16:47",
       "category": "frontend",
@@ -1072,8 +1083,8 @@
       "date": "2026-12-21",
       "hour": "06:20",
       "category": "release",
-      "state": "now",
-      "label": "Hazırlık",
+      "state": "done",
+      "label": "Hazırlık tamamlandı",
       "title": "Korumalı üye akışı hazırlanıyor",
       "summary": "V30 ana ekranı korumalı önizlemede görüldü. Hesap ve özel portre işlemleri yerelde ayrı doğrulandı.",
       "change": "Görsel önizlemede üyelik ve portre kaydı kapalı.",
