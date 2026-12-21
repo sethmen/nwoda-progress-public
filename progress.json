@@ -25,7 +25,7 @@
           "id": "pilot-scope",
           "title": "Pilot kapsamı",
           "state": "done",
-          "summary": "İlk portre, gizlilik ve diller arası keşif hedefe alındı."
+          "summary": "İlk teslim, kayıt ve özel portre/geçmiş ile sınırlı. Discover ve paylaşım açık değil."
         },
         {
           "id": "tags-slot",
@@ -839,8 +839,8 @@
           "id": "protected-preview",
           "title": "Korumalı önizleme",
           "state": "done",
-          "summary": "Sentetik giriş, ilk özel kayıt, yeniden giriş, ikinci hesabın ayrımı ve Atla korumalı önizlemede geçti. Ortak staging ayrı.",
-          "technicalTitle": "Preview E2E · İlk kayıt ve yeniden giriş"
+          "summary": "Aynı V30 adayında sentetik kayıt, ilk özel portre, geçmişi koruyan ekleme ve parola yenileme geçti. Ortak staging ayrı.",
+          "technicalTitle": "Preview E2E · Kayıt, özel portre, geçmiş ve kurtarma"
         },
         {
           "id": "rollback",
@@ -853,7 +853,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Birleşik yerel regresyon geçti. Yazılabilir ortak sürüm için barındırılan son kabul ve insan incelemesi açık.",
+          "summary": "Korumalı tarayıcı provası geçti. Yazılabilir ortak staging, geri dönüş ve insan incelemesi ayrı.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -1032,6 +1032,18 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-21",
+      "hour": "15:45",
+      "category": "release",
+      "state": "done",
+      "label": "Korumalı önizleme",
+      "title": "V30 özel portre akışı tek adayda doğrulandı",
+      "summary": "İlk portreye yeni düşünce eklendi; önceki hâl geçmişte kaldı ve parola yenilemesinden sonra iki hâl de açıldı.",
+      "change": "Kayıt, ilk özel portre, düşünce ekleme ve parola kurtarma aynı V30 adayında sınandı.",
+      "proof": "Mobil ve masaüstü Chrome’da iki sentetik üyelik kullanıldı. İkinci üyenin alanı boş kaldı; geçici test kayıtları ve erişimler kaldırıldı.",
+      "next": "Ortak staging ve canlı değişmedi. Son teslim için geri dönüş ve gizlilik incelemesi açık."
+    },
     {
       "date": "2026-12-20",
       "hour": "16:47",
@@ -1350,5 +1362,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "07:00"
+  "updatedHour": "15:45"
 }
