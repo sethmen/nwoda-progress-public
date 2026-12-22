@@ -154,6 +154,16 @@
       ],
       "reports": [
         {
+          "title": "Mobil ana sayfa · Daha kısa akış",
+          "technicalTitle": "Mobil ana sayfa · Daha kısa akış",
+          "group": "Mobil arayüz",
+          "date": "2026-12-22",
+          "plain": "Giriş, etkileşimli örnek portre ve kayıt çağrısı üç kısa bölümde toplandı.",
+          "level": "Yerel",
+          "change": "Mobilde tekrarlanan açıklamalar kaldırıldı; örnek portrede tarih seçimi ve ziyaretçi görünümü korundu.",
+          "proof": "Dar ekranlarda yerel tarayıcı kontrolü geçti; masaüstü görünümü değişmedi. Yeni aday canlıya alınmadı."
+        },
+        {
           "title": "My Space başlık kartı · Yerel kabul",
           "technicalTitle": "V30-UX-01 · Başlık yerel kabulü",
           "group": "Ekran karşılaştırması",
@@ -1396,5 +1406,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "02:26"
+  "updatedHour": "07:00"
 }
