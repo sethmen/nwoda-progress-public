@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "urun",
@@ -153,6 +153,17 @@
         }
       ],
       "reports": [
+        {
+          "title": "Sprint 1 · 10 Extras",
+          "technicalTitle": "Sprint 1 · 10 Extras",
+          "group": "My Space",
+          "date": "2026-12-23",
+          "hour": "01:32",
+          "plain": "Gün adı, kısa alt metin ve isteğe bağlı duygu seçimi yerel adayda çalışıyor.",
+          "level": "Yerel",
+          "change": "Örnek hesapta kaydetme, yenileme ve hesap ayrımı doğrulandı.",
+          "proof": "212 otomatik test ve 11 rota geçti. Fiziksel iPhone Safari ve yönetilen ortam kabulü açık; ürün yayını değişmedi."
+        },
         {
           "title": "Mobil ana sayfa · Daha kısa akış",
           "technicalTitle": "Mobil ana sayfa · Daha kısa akış",
@@ -1406,5 +1417,5 @@
       "summary": "V30’un görsel dili korunur. Demo kodu ve tarayıcıdaki geçici veri üretim uygulamasına taşınmaz."
     }
   ],
-  "updatedHour": "07:00"
+  "updatedHour": "01:32"
 }
