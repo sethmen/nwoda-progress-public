@@ -154,6 +154,28 @@
       ],
       "reports": [
         {
+          "title": "V1 Mobile · Düşünce ekleme ve ağırlık",
+          "technicalTitle": "V1 Mobile · Özel düşünce ekleme ve canlı ağırlık önizlemesi",
+          "group": "My Space",
+          "date": "2026-12-25",
+          "hour": "04:51",
+          "plain": "Üye düşüncesini yazıp portredeki payını canlı olarak düzenleyebiliyor ve özel kaydedebiliyor.",
+          "level": "Yerel",
+          "change": "Taslak, kayıt adımları ve bağlantı kesildiğinde belirsiz kayıt sonucu doğru ayrılıyor.",
+          "proof": "Sentetik tarayıcıda tek kayıt, önceki portrenin korunması ve hesap ayrımı doğrulandı; son veri ve cihaz kabulü açık."
+        },
+        {
+          "title": "V1 Mobile · Üç portre görünümü",
+          "technicalTitle": "V1 Mobile · Portre, Mind Bar ve sıralı liste",
+          "group": "My Space",
+          "date": "2026-12-25",
+          "hour": "04:21",
+          "plain": "Üye aynı düşünceleri portre, renk şeridi veya sıralı listede görebiliyor.",
+          "level": "Yerel",
+          "change": "Seçilen düşünce üç görünümde aynı renk ve önem sırasıyla gösteriliyor.",
+          "proof": "Yerel sentetik tarayıcıda dokunma, kaydırma, seçim ve geçmişin salt okunur kalması doğrulandı."
+        },
+        {
           "title": "V1 Mobile · Zaman çizelgesi",
           "technicalTitle": "V1 Mobile · Kayıtlı zaman çizelgesi ve gün başlığı",
           "group": "My Space",
@@ -1077,6 +1099,17 @@
   "timeline": [
     {
       "date": "2026-12-25",
+      "hour": "04:51",
+      "category": "frontend",
+      "state": "done",
+      "title": "Mobil portre görünümleri ve düşünce ekleme",
+      "summary": "Üç gösterim biçimi ve özel düşünce ekleme yerel olarak doğrulandı.",
+      "change": "Üye gerçek düşünce sıralamasını üç biçimde görüyor, yeni düşüncenin ağırlığını önizleyip kaydedebiliyor.",
+      "proof": "Yerel sentetik tarayıcı ve regresyon kontrolleri, tek kayıt ve önceki portrenin korunması geçti.",
+      "next": "Gün adı, duygu seçimi ve sonraki veri kabulü açık; ortak staging ve canlı değişmedi."
+    },
+    {
+      "date": "2026-12-25",
       "hour": "03:41",
       "category": "frontend",
       "state": "done",
@@ -1456,5 +1489,5 @@
       "summary": "Boş ekrandan başlayıp yukarıdan aşağı tek arayüz öğesini, her seferinde tam ekran içinde tasarlıyoruz. Revize edip onayladığımız öğeyi sabitliyor, sonra sıradakine geçiyoruz. Mobil ve masaüstü tasarımını ayrı, iş mantığını ortak tutuyoruz; kod entegrasyonu ve QA tasarım onayından sonra geliyor."
     }
   ],
-  "updatedHour": "03:41"
+  "updatedHour": "07:00"
 }
