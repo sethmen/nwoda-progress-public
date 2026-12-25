@@ -37,7 +37,7 @@
           "id": "invite-pilot",
           "title": "Davetli pilot",
           "state": "next",
-          "summary": "Pilot sürümü yalnız kabul tamamlandıktan sonra davetlilerle paylaşılacak.",
+          "summary": "İlk davetli beta için mobil erişim önceliklendirildi; son kabul sonrası açılması planlanıyor.",
           "technicalTitle": "Invited pilot · Davetli erişimi"
         }
       ],
@@ -551,6 +551,28 @@
       ],
       "reports": [
         {
+          "title": "Sıralı liste · İki düşüncenin pay takası",
+          "technicalTitle": "Sıralı düşüncelerde pay takası",
+          "group": "Ağırlık kuralları",
+          "date": "2026-12-25",
+          "hour": "13:00",
+          "plain": "Üye iki düşüncenin önem sıralamasını değiştirirken diğer paylar korunur.",
+          "level": "Yerel",
+          "change": "Takas yalnız seçilen iki düşüncenin payını değiştirir; kilit ve geçmiş korunur.",
+          "proof": "Yerel gerçek veritabanı ve sentetik tarayıcı kontrolleri geçti; geçersiz veya güncel olmayan takas reddedildi."
+        },
+        {
+          "title": "Düşünce ağırlığı · Kalıcı kilit",
+          "technicalTitle": "Kilitli düşüncenin kalıcı ağırlığı",
+          "group": "Ağırlık kuralları",
+          "date": "2026-12-25",
+          "hour": "13:00",
+          "plain": "Üye düşüncesinin ağırlığını kilitler veya açar; yeniden açtığında seçimi korunur.",
+          "level": "Yerel",
+          "change": "Kilitli pay, diğer düşünceler düzenlenirken değişmeden kalır.",
+          "proof": "Yerel veritabanında ve sentetik tarayıcıda kayıt, yeniden okuma ve eşzamanlı değişiklikler sınandı."
+        },
+        {
           "title": "Ortak düşünce doğrulaması",
           "level": "CI",
           "change": "Yazılan düşünceyi doğrulama kuralları ortaklaştırıldı.",
@@ -682,6 +704,39 @@
         }
       ],
       "reports": [
+        {
+          "title": "Gün ve düşünce · Ayrı duygu kaydı",
+          "technicalTitle": "Duygu sözlüğü · Kalıcı veri ve uyumlu okuma",
+          "group": "Duygu ve günlük kayıt",
+          "date": "2026-12-25",
+          "hour": "14:00",
+          "plain": "Üye ana duygu ve alt duyguyu gününe veya düşüncesine ayrı ekleyebilir.",
+          "level": "Yerel",
+          "change": "Yeni ve eski duygu değerleri ile geçmiş korunarak ayrı şekilde okunuyor.",
+          "proof": "Yerel veritabanı ve sentetik tarayıcıda seçim, yeniden açma ve salt okunur geri dönüş doğrulandı."
+        },
+        {
+          "title": "Hesap saat dilimi ve sabit tarihçe",
+          "technicalTitle": "Hesap saat dilimi · Geçmiş bütünlüğü",
+          "group": "Zaman çizelgesi",
+          "date": "2026-12-25",
+          "hour": "12:00",
+          "plain": "Üye hesabının saat dilimini seçebilir; önceki kayıtların günü değişmez.",
+          "level": "Yerel",
+          "change": "Saat, gün ve dönem seçimi hesap bölgesine bağlandı; eski geçmiş korundu.",
+          "proof": "Yerel veritabanı ve sentetik tarayıcıda saat değişimi ve farklı gün sınırları doğrulandı."
+        },
+        {
+          "title": "Özel portre · Birleşik veri temeli",
+          "technicalTitle": "Özel portre kaydı ve eşzamanlılık",
+          "group": "Veri bütünlüğü",
+          "date": "2026-12-25",
+          "hour": "11:00",
+          "plain": "Aynı portreye iki eşzamanlı işlem geldiğinde tek geçerli kayıt korunuyor.",
+          "level": "Yerel",
+          "change": "Kayıt bütünlüğü, geçmiş ve hesap ayrımı yerel veri katmanında sınandı.",
+          "proof": "Ağdan yalıtılmış gerçek yerel veritabanında tek kayıt, eski sürümün reddi ve mevcut özel geçmiş doğrulandı. Yönetilen kabul açık."
+        },
         {
           "title": "Güvenli kayıt bağlantısı",
           "technicalTitle": "HTTPS → PostgreSQL · İzole yazma yolu",
@@ -918,7 +973,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Korumalı tarayıcı provası geçti. Yazılabilir ortak staging, geri dönüş ve insan incelemesi ayrı.",
+          "summary": "Son adayın gerçek yönetilen üye/veri kabulü ve geri dönüşü tamamlanmadan ortak staging doğrulanmış sayılmayacak.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -930,6 +985,17 @@
         }
       ],
       "reports": [
+        {
+          "title": "Birleşik özel portre akışı · Yerel kabul",
+          "technicalTitle": "Son veri akışının yerel bütünlük kontrolü",
+          "group": "MVP doğrulama",
+          "date": "2026-12-25",
+          "hour": "18:14",
+          "plain": "İlk portre, yeni düşünce, tarihçe, duygu ve ağırlık işlemleri aynı aday üzerinde yerel olarak doğrulandı.",
+          "level": "Yerel",
+          "change": "Kayıt tekrarı, zaman ayarı, eski geçmiş ve belirsiz kayıt sonucu birlikte kontrol edildi.",
+          "proof": "Yerel regresyon ve derleme geçti. Gerçek yönetilen hesap/veri kabulü ve son fiziksel cihaz kontrolü henüz açık."
+        },
         {
           "title": "Birleşik NWODA regresyonu",
           "technicalTitle": "Private-first regresyon · Mobil ve masaüstü",
@@ -1099,6 +1165,18 @@
   "timeline": [
     {
       "date": "2026-12-25",
+      "hour": "18:14",
+      "category": "database",
+      "state": "done",
+      "label": "Yerel DATA kabulü",
+      "title": "Özel portre veri akışları yerelde doğrulandı",
+      "summary": "Hesap saati, ağırlık kilidi, pay takası ve gün/düşünce duyguları yerel olarak çalışıyor.",
+      "change": "Önceki özel portre ve tarihçe korunuyor; aynı akışların mobil ve masaüstü sunumu ayrı.",
+      "proof": "Yalıtılmış yerel veritabanı, sentetik tarayıcı ve regresyon kontrolleri geçti.",
+      "next": "Aynı adayın gerçek yönetilen üyelik, veri kaydı ve geri dönüş kabulü; fiziksel cihaz kontrolü ve bağımsız inceleme açık."
+    },
+    {
+      "date": "2026-12-25",
       "hour": "04:51",
       "category": "frontend",
       "state": "done",
@@ -1141,7 +1219,7 @@
       "summary": "Korumalı kayıt, geçmiş ve geri dönüş doğrulandı; canlı yayın kararı ayrı.",
       "change": "Geçici prova erişimi kapatıldı; görsel düzeltme ayrı doğrulandı.",
       "proof": "İşlevsel ve görsel testler ayrı kaydedildi.",
-      "next": "Bağımsız inceleme ve arkadaş kapalı betası için ayrı karar."
+      "next": "Son adayın gerçek üyelik ve veritabanı kabulü, fiziksel mobil cihaz ve bağımsız güvenlik incelemesi."
     },
     {
       "date": "2026-12-21",
@@ -1487,7 +1565,12 @@
       "group": "Tasarım",
       "title": "Progressive UI Lock (PUL)",
       "summary": "Boş ekrandan başlayıp yukarıdan aşağı tek arayüz öğesini, her seferinde tam ekran içinde tasarlıyoruz. Revize edip onayladığımız öğeyi sabitliyor, sonra sıradakine geçiyoruz. Mobil ve masaüstü tasarımını ayrı, iş mantığını ortak tutuyoruz; kod entegrasyonu ve QA tasarım onayından sonra geliyor."
+    },
+    {
+      "group": "Strateji",
+      "title": "PUL–CODE–DATA",
+      "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "07:00"
+  "updatedHour": "19:00"
 }
