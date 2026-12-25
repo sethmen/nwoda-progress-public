@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "categories": [
     {
       "id": "urun",
@@ -153,6 +153,28 @@
         }
       ],
       "reports": [
+        {
+          "title": "V1 Mobile · Zaman çizelgesi",
+          "technicalTitle": "V1 Mobile · Kayıtlı zaman çizelgesi ve gün başlığı",
+          "group": "My Space",
+          "date": "2026-12-25",
+          "hour": "03:41",
+          "plain": "Üye kayıtlı portreler arasında geçip güncel portresine dönebiliyor; gün adı ve duygu bilgileri korunuyor.",
+          "level": "Yerel",
+          "change": "Geçmiş salt okunur; aynı gün içindeki ayrı kayıtlar ve gerçek kayıt saatleri korunuyor.",
+          "proof": "Yerel sentetik tarayıcıda 71 test ve mobil/masaüstü karşılaştırması geçti. Hesap saat dilimi ile gün/hafta/ay kapanışları veri entegrasyonu bekliyor."
+        },
+        {
+          "title": "V1 Mobile ve V30 Desktop · Sunum ayrımı",
+          "technicalTitle": "Mobil ve masaüstü bağımsız arayüz bileşenleri",
+          "group": "Mobil arayüz",
+          "date": "2026-12-25",
+          "hour": "03:29",
+          "plain": "Mobil ve masaüstü görünümü birbirini etkilemeden revize edilebilir; ortak işlevler korunuyor.",
+          "level": "Yerel",
+          "change": "V1 Mobile profil bandı, sekmeler ve navigasyonun sunum katmanı ayrıldı.",
+          "proof": "55 test, altı ekran karşılaştırmasında sıfır piksel farkı ve iki yönlü görsel izolasyon kontrolü geçti."
+        },
         {
           "title": "Sprint 1 · 10 Extras",
           "technicalTitle": "Sprint 1 · 10 Extras",
@@ -1054,6 +1076,18 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-25",
+      "hour": "03:41",
+      "category": "frontend",
+      "state": "done",
+      "label": "Yerel CODE kabulü",
+      "title": "V1 Mobile sunumu ve kayıtlı zaman çizelgesi",
+      "summary": "Mobil ve masaüstü tasarım katmanları ayrıldı; mobil geçmiş seçimi ve gün bilgisi yerel olarak doğrulandı.",
+      "change": "Mobil tarih seçimi geçmiş portreyi değiştirmeden gösteriyor; Now güncel portreye dönüyor.",
+      "proof": "İki yönlü görsel izolasyon, 71 otomatik test ve sentetik tarayıcı kontrolleri geçti.",
+      "next": "Hesap saat dilimi ve dönem kapanışlarının veri entegrasyonu açık; ortak staging ve canlı değişmedi."
+    },
+    {
       "date": "2026-12-22",
       "hour": "02:26",
       "category": "mobile",
@@ -1422,5 +1456,5 @@
       "summary": "Boş ekrandan başlayıp yukarıdan aşağı tek arayüz öğesini, her seferinde tam ekran içinde tasarlıyoruz. Revize edip onayladığımız öğeyi sabitliyor, sonra sıradakine geçiyoruz. Mobil ve masaüstü tasarımını ayrı, iş mantığını ortak tutuyoruz; kod entegrasyonu ve QA tasarım onayından sonra geliyor."
     }
   ],
-  "updatedHour": "01:32"
+  "updatedHour": "03:41"
 }
