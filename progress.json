@@ -699,7 +699,7 @@
           "id": "recovery-data",
           "title": "Geçiş provasında veri bütünlüğü",
           "state": "next",
-          "summary": "Kurtarma açılıp kapanırken kayıtların ve izinlerin korunması doğrulanacak.",
+          "summary": "Güncel portrede yerel veri kabulü ve izole üyelik provası geçti; yönetilen ortamda kalıcı portre ve kurtarma doğrulaması açık.",
           "technicalTitle": "Recovery integrity · Geçişte veri tutarlılığı"
         }
       ],
@@ -973,7 +973,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Son adayın gerçek yönetilen üye/veri kabulü ve geri dönüşü tamamlanmadan ortak staging doğrulanmış sayılmayacak.",
+          "summary": "Güncel korumalı adayın iki test üyeliği doğrulandı; gerçek portre ve kurtarma kabulü tamamlanmadan ortak staging açılmayacak.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -1211,15 +1211,15 @@
       "next": "Üretim ve ortak staging değişmedi."
     },
     {
-      "date": "2026-12-22",
-      "hour": "02:26",
+      "date": "2026-12-25",
+      "hour": "22:30",
       "category": "release",
       "state": "now",
       "title": "Özel MVP’nin teslim kontrolleri",
-      "summary": "Korumalı kayıt, geçmiş ve geri dönüş doğrulandı; canlı yayın kararı ayrı.",
-      "change": "Geçici prova erişimi kapatıldı; görsel düzeltme ayrı doğrulandı.",
-      "proof": "İşlevsel ve görsel testler ayrı kaydedildi.",
-      "next": "Son adayın gerçek üyelik ve veritabanı kabulü, fiziksel mobil cihaz ve bağımsız güvenlik incelemesi."
+      "summary": "Güncel adayda iki test üyeliğinin kayıt, e-posta doğrulama ve My Space akışı geçti; kalıcı portre ve kurtarma kabulü açık.",
+      "change": "Geçici prova erişimleri ve test kayıtları güvenle kaldırıldı.",
+      "proof": "Ayrı korumalı ortamda iki sentetik üyelik ve güvenli kapanış doğrulandı.",
+      "next": "Güncel adayın gerçek veri kaydı, yeniden giriş, parola kurtarma, fiziksel mobil cihaz ve bağımsız kabulü; canlı yayın ayrı."
     },
     {
       "date": "2026-12-21",
@@ -1572,5 +1572,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "19:00"
+  "updatedHour": "22:30"
 }
