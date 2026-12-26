@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "urun",
@@ -537,8 +537,8 @@
         {
           "id": "edit-rules",
           "title": "Normal düzenleme ve ağırlık değişimi",
-          "state": "next",
-          "summary": "İlk kayıt dışındaki günlük düzenleme davranışları birlikte doğrulanacak.",
+          "state": "done",
+          "summary": "Korumalı gerçek test ortamında yeni düşünce, ağırlık düzenleme, kilit ve pay takası kaydedildi; yeniden girişte geçmiş korundu.",
           "technicalTitle": "Portrait updates · Kilitler ve ağırlıklar"
         },
         {
@@ -698,8 +698,8 @@
         {
           "id": "recovery-data",
           "title": "Geçiş provasında veri bütünlüğü",
-          "state": "next",
-          "summary": "Güncel portrede yerel veri kabulü ve izole üyelik provası geçti; yönetilen ortamda kalıcı portre ve kurtarma doğrulaması açık.",
+          "state": "done",
+          "summary": "Ayrı gerçek yönetilen ortamda özel portre ve geçmiş, iki ayrı hesap ve parola kurtarma doğrulandı; test erişimleri güvenle kapatıldı.",
           "technicalTitle": "Recovery integrity · Geçişte veri tutarlılığı"
         }
       ],
@@ -973,7 +973,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Güncel korumalı adayın iki test üyeliği doğrulandı; gerçek portre ve kurtarma kabulü tamamlanmadan ortak staging açılmayacak.",
+          "summary": "Güncel korumalı adayın gerçek hesap/veri ve kurtarma kabulü geçti. Son fiziksel iPhone, geri dönüş ve bağımsız inceleme tamamlanmadan ortak staging ve beta açılmayacak.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -985,6 +985,17 @@
         }
       ],
       "reports": [
+        {
+          "title": "Özel portre ve parola kurtarma · Gerçek kabul",
+          "technicalTitle": "Yönetilen veri kabulü · Özel portre ve kimlik ayrımı",
+          "group": "MVP doğrulama",
+          "date": "2026-12-27",
+          "hour": "00:36",
+          "plain": "Üye düşünceyi ekler, ağırlığını düzenler, kilitler veya sıralar; tekrar giriş ve parola kurtarma sonrası aynı portreyi görür.",
+          "level": "Korumalı önizleme",
+          "change": "Kilit ve sıralama kalıcı kaydedildi; geçmiş ve hesap ayrımı korunuyor.",
+          "proof": "Gerçek yönetilen test ortamında iki sentetik hesap, tarayıcı ve sunucu kontrolü; geçici erişimler kapatıldı. Genel üyelik ve canlı kapalı."
+        },
         {
           "title": "Birleşik özel portre akışı · Yerel kabul",
           "technicalTitle": "Son veri akışının yerel bütünlük kontrolü",
@@ -1164,6 +1175,18 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-27",
+      "hour": "00:36",
+      "category": "release",
+      "state": "done",
+      "label": "Yönetilen veri kabulü",
+      "title": "Özel portre ve hesap kurtarma doğrulandı",
+      "summary": "Gerçek korumalı adayda düşünce ekleme, düzenleme, kilit, sıralama, geçmiş, hesap ayrımı ve parola kurtarma geçti.",
+      "change": "Kullanıcı kendi özel portresini saklıyor; düşünce ağırlıkları ve geçmiş yeniden girişte korunuyor.",
+      "proof": "Ayrı yönetilen test ortamı, gerçek tarayıcı, doğrudan yetkilendirme kontrolü ve güvenli kapanış doğrulandı.",
+      "next": "Güncel adayda fiziksel iPhone Safari, geri dönüş ve bağımsız inceleme. Kapalı beta ve canlı yayın henüz açılmadı."
+    },
+    {
       "date": "2026-12-25",
       "hour": "18:14",
       "category": "database",
@@ -1216,10 +1239,10 @@
       "category": "release",
       "state": "now",
       "title": "Özel MVP’nin teslim kontrolleri",
-      "summary": "Güncel adayda iki test üyeliğinin kayıt, e-posta doğrulama ve My Space akışı geçti; kalıcı portre ve kurtarma kabulü açık.",
-      "change": "Geçici prova erişimleri ve test kayıtları güvenle kaldırıldı.",
-      "proof": "Ayrı korumalı ortamda iki sentetik üyelik ve güvenli kapanış doğrulandı.",
-      "next": "Güncel adayın gerçek veri kaydı, yeniden giriş, parola kurtarma, fiziksel mobil cihaz ve bağımsız kabulü; canlı yayın ayrı."
+      "summary": "Güncel korumalı adayda gerçek kayıt, veri, hesap ayrımı ve kurtarma kabulü tamamlandı.",
+      "change": "Geçici prova erişimleri kapalı; doğrulanmış test portresi ve geçmiş korunuyor.",
+      "proof": "Ayrı yönetilen ortamda gerçek tarayıcı, kalıcı özel portre ve güvenli kapanış geçti.",
+      "next": "Fiziksel iPhone Safari, geri dönüş ve bağımsız inceleme; canlı yayın ayrı."
     },
     {
       "date": "2026-12-21",
@@ -1572,5 +1595,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "22:30"
+  "updatedHour": "00:36"
 }
