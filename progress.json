@@ -154,6 +154,16 @@
       ],
       "reports": [
         {
+          "title": "Mobil portre · Görsel akıcılık ve tek düşünce gösterimi",
+          "technicalTitle": "V1 Mobile · Görsel kalite kontrolü",
+          "group": "Duyarlı arayüz kabulü",
+          "date": "2026-12-27",
+          "level": "Yerel",
+          "plain": "Portre etkileşimi daha akıcı, kaydedilen düşünce tek kez görünüyor.",
+          "change": "Onaylanan mobil tasarım ile karşılaştırıldı; gereksiz yeniden çizimler ve tekrar eden kart düzeltildi.",
+          "proof": "Yerel tarayıcı ve regresyon kontrolleri geçti; son gerçek telefon görsel kontrolü açık."
+        },
+        {
           "title": "V1 Mobile · Düşünce ekleme ve ağırlık",
           "technicalTitle": "V1 Mobile · Özel düşünce ekleme ve canlı ağırlık önizlemesi",
           "group": "My Space",
@@ -983,14 +993,14 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Güncel adayın hesap, veri, kurtarma, fiziksel mobil cihaz ve geri dönüş kabulü geçti. Bağımsız inceleme ve son görsel QA tamamlanmadan ortak staging ve beta açılmayacak.",
+          "summary": "Güncel adayda temel hesap, veri ve fiziksel mobil kabulü geçti; mobil görsel düzeltmeler yerelde doğrulandı. Yeni beta ortamında normal üyelik henüz açık değil.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
           "id": "pilot-approval",
           "title": "Pilot yayın onayı",
           "state": "next",
-          "summary": "İnsan kabulünden sonra davetli erişimi açılacak.",
+          "summary": "E-posta, özel kayıt, güvenli geri dönüş ve insan uzman incelemesinden sonra beta üyeliği açılacak.",
           "technicalTitle": "Release gate · Pilot yayın kararı"
         }
       ],
@@ -1186,6 +1196,16 @@
   "timeline": [
     {
       "date": "2026-12-27",
+      "category": "frontend",
+      "state": "done",
+      "title": "Mobil portre görsel kalite kontrolü",
+      "summary": "Onaylı tasarıma göre iki görsel sorun yerelde giderildi.",
+      "change": "Onaylanan mobil tasarım ile karşılaştırıldı; gereksiz yeniden çizimler ve tekrar eden kart düzeltildi.",
+      "proof": "Yerel tarayıcı ve regresyon kontrolleri geçti; son gerçek telefon görsel kontrolü açık.",
+      "next": "Gerçek mobil tarayıcıda son görsel kabul bekleniyor."
+    },
+    {
+      "date": "2026-12-27",
       "category": "mobile",
       "state": "done",
       "title": "Mobil cihazda özel kayıt ve geri dönüş doğrulandı",
@@ -1255,14 +1275,14 @@
     },
     {
       "date": "2026-12-27",
-      "hour": "04:50",
+      "hour": "18:49",
       "category": "release",
       "state": "now",
       "title": "Özel MVP’nin teslim kontrolleri",
-      "summary": "Özel düşünce kaydı ve geri dönüş fiziksel mobil cihazda doğrulandı.",
-      "change": "Korumalı üye, veri ve mobil cihaz kabulü tamamlandı; pilot kapalı.",
-      "proof": "Gerçek tarayıcı, kalıcı özel portre ve güvenli geri dönüş doğrulandı.",
-      "next": "Bağımsız inceleme ve son mobil görsel QA; ortak staging ve pilot açılışı ayrı."
+      "summary": "Mobil görsel iyileştirme yerelde geçti; ayrı beta hazırlığı sürüyor.",
+      "change": "Korumalı test ortamı ve yeni üyelik altyapısı hazırlanıyor; normal üyelik henüz açık değil.",
+      "proof": "Ayrı ortamdaki güvenli bağlantı ve masaüstünden mobil yönlendirme doğrulandı. Hesap yolları yerelde sınandı.",
+      "next": "E-posta doğrulama, kalıcı özel kayıt, parola kurtarma ve bağımsız güvenlik incelemesi; gerçek beta açılışı ayrı."
     },
     {
       "date": "2026-12-21",
@@ -1604,5 +1624,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "04:50"
+  "updatedHour": "18:49"
 }
