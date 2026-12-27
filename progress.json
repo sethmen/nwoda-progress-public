@@ -880,6 +880,16 @@
       ],
       "reports": [
         {
+          "title": "Fiziksel mobil cihaz · Özel portre ve geri dönüş",
+          "technicalTitle": "Mobil cihazda özel düşünce kalıcılığı ve güvenli geri dönüş",
+          "group": "MVP doğrulama",
+          "date": "2026-12-27",
+          "plain": "Mobil cihazda özel düşünce kaydı ve yeniden yüklemede kalıcılık doğrulandı.",
+          "level": "Korumalı önizleme",
+          "change": "Yazma kapatıldığında yeni değişiklik reddedildi; mevcut portre korunmaya devam etti.",
+          "proof": "Gerçek iPhone üzerinde korumalı tarayıcı ve güvenli geri dönüş doğrulandı. Pilot henüz açık değil."
+        },
+        {
           "title": "Dar ekranda özel düşünce ve yüzde kilidi",
           "level": "Yerel",
           "change": "Dar ekranda 180 karakterli özel düşünce ve %55 kilit korundu.",
@@ -973,7 +983,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Güncel korumalı adayın gerçek hesap/veri ve kurtarma kabulü geçti. Son fiziksel iPhone, geri dönüş ve bağımsız inceleme tamamlanmadan ortak staging ve beta açılmayacak.",
+          "summary": "Güncel adayın hesap, veri, kurtarma, fiziksel mobil cihaz ve geri dönüş kabulü geçti. Bağımsız inceleme ve son görsel QA tamamlanmadan ortak staging ve beta açılmayacak.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -1176,6 +1186,16 @@
   "timeline": [
     {
       "date": "2026-12-27",
+      "category": "mobile",
+      "state": "done",
+      "title": "Mobil cihazda özel kayıt ve geri dönüş doğrulandı",
+      "summary": "Gerçek iPhone’da özel düşünce kaydı, yeniden yükleme ve güvenli geri dönüş geçti.",
+      "change": "Yeni düşünce kalıcı kaldı; yazma kapatıldığında eski portre korunmaya devam etti.",
+      "proof": "Korumalı test ortamında fiziksel cihaz ile doğrulandı.",
+      "next": "Bağımsız inceleme ve son görsel QA; pilot henüz açık değil."
+    },
+    {
+      "date": "2026-12-27",
       "hour": "00:36",
       "category": "release",
       "state": "done",
@@ -1234,15 +1254,15 @@
       "next": "Üretim ve ortak staging değişmedi."
     },
     {
-      "date": "2026-12-25",
-      "hour": "22:30",
+      "date": "2026-12-27",
+      "hour": "04:50",
       "category": "release",
       "state": "now",
       "title": "Özel MVP’nin teslim kontrolleri",
-      "summary": "Güncel korumalı adayda gerçek kayıt, veri, hesap ayrımı ve kurtarma kabulü tamamlandı.",
-      "change": "Geçici prova erişimleri kapalı; doğrulanmış test portresi ve geçmiş korunuyor.",
-      "proof": "Ayrı yönetilen ortamda gerçek tarayıcı, kalıcı özel portre ve güvenli kapanış geçti.",
-      "next": "Fiziksel iPhone Safari, geri dönüş ve bağımsız inceleme; canlı yayın ayrı."
+      "summary": "Özel düşünce kaydı ve geri dönüş fiziksel mobil cihazda doğrulandı.",
+      "change": "Korumalı üye, veri ve mobil cihaz kabulü tamamlandı; pilot kapalı.",
+      "proof": "Gerçek tarayıcı, kalıcı özel portre ve güvenli geri dönüş doğrulandı.",
+      "next": "Bağımsız inceleme ve son mobil görsel QA; ortak staging ve pilot açılışı ayrı."
     },
     {
       "date": "2026-12-21",
@@ -1255,17 +1275,6 @@
       "change": "Kayıt, ilk özel portre, düşünce ekleme ve parola kurtarma aynı V30 adayında sınandı.",
       "proof": "Mobil ve masaüstü Chrome’da iki sentetik üyelik kullanıldı. İkinci üyenin alanı boş kaldı; geçici test kayıtları ve erişimler kaldırıldı.",
       "next": "Ortak staging ve canlı değişmedi. Son teslim için geri dönüş ve gizlilik incelemesi açık."
-    },
-    {
-      "date": "2026-12-21",
-      "hour": "15:45",
-      "category": "release",
-      "state": "now",
-      "title": "Son teslim kontrolleri bekliyor",
-      "summary": "Korumalı V30 üye akışı geçti. Ortak staging ve canlı henüz açılmadı.",
-      "change": "Son birleşik tarayıcı provası tamamlandı; yayın kapısı değişmedi.",
-      "proof": "İki sentetik üyelikte test yapıldı; önceki portre korundu ve geçici kaynaklar kaldırıldı.",
-      "next": "Adayın geri dönüşünü ve kritik gizlilik kontrollerini doğrula; yayın için ayrı karar ver."
     },
     {
       "date": "2026-12-20",
@@ -1595,5 +1604,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "00:36"
+  "updatedHour": "04:50"
 }
