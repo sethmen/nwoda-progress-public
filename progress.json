@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "urun",
@@ -993,14 +993,14 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Güncel adayda temel hesap, veri ve fiziksel mobil kabulü geçti; mobil görsel düzeltmeler yerelde doğrulandı. Yeni beta ortamında normal üyelik henüz açık değil.",
+          "summary": "Ayrı testte temel özel portre ve kurtarma doğrulandı; son mobil giriş ve görsel düzeltmeler için fiziksel cihaz kabulü açık. Davetli pilot henüz açık değil.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
           "id": "pilot-approval",
           "title": "Pilot yayın onayı",
           "state": "next",
-          "summary": "E-posta, özel kayıt, güvenli geri dönüş ve insan uzman incelemesinden sonra beta üyeliği açılacak.",
+          "summary": "Son mobil cihaz kabulü, bağımsız insan incelemesi ve beta işletim kontrolleri tamamlanınca davetli pilot ayrıca değerlendirilecek.",
           "technicalTitle": "Release gate · Pilot yayın kararı"
         }
       ],
@@ -1274,15 +1274,15 @@
       "next": "Üretim ve ortak staging değişmedi."
     },
     {
-      "date": "2026-12-27",
-      "hour": "18:49",
+      "date": "2026-12-28",
+      "hour": "19:00",
       "category": "release",
       "state": "now",
-      "title": "Özel MVP’nin teslim kontrolleri",
-      "summary": "Mobil görsel iyileştirme yerelde geçti; ayrı beta hazırlığı sürüyor.",
-      "change": "Korumalı test ortamı ve yeni üyelik altyapısı hazırlanıyor; normal üyelik henüz açık değil.",
-      "proof": "Ayrı ortamdaki güvenli bağlantı ve masaüstünden mobil yönlendirme doğrulandı. Hesap yolları yerelde sınandı.",
-      "next": "E-posta doğrulama, kalıcı özel kayıt, parola kurtarma ve bağımsız güvenlik incelemesi; gerçek beta açılışı ayrı."
+      "title": "Özel MVP’nin mobil teslim kontrolleri",
+      "summary": "Mobil arayüz düzeltmeleri ayrı testte; gerçek telefon kabulü sürüyor.",
+      "change": "Özel düşünce ekleme ve gün adlandırma ekranlarında metin girişi ile klavye davranışı iyileştiriliyor.",
+      "proof": "Son aday otomatik regresyon ve dar ekran tarayıcı kontrollerinden geçti; fiziksel telefon klavye sonucu henüz doğrulanmadı.",
+      "next": "Gerçek mobil klavye ve görsel kabulü, bağımsız insan incelemesi ve davetli pilot hazırlığı."
     },
     {
       "date": "2026-12-21",
@@ -1624,5 +1624,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "18:49"
+  "updatedHour": "19:00"
 }
