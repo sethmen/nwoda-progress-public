@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "urun",
@@ -80,9 +80,9 @@
           "standardEvidence": "Kullanıcı, problem, başarı, kapsam ve test edilebilir ana akış onaylandı."
         },
         {
-          "phase": "Pilot öncesi",
+          "phase": "Kapsama bağlı",
           "title": "Çok dilli Discover senaryoları",
-          "summary": "Aynı dil ve tüm diller seçeneklerini, eşdeğer ve eşdeğer olmayan örneklerle kabul et.",
+          "summary": "Sprint 2 ve sonrası; özel portre pilotu önkoşulu değil. Aynı dil ve tüm diller seçeneklerini, eşdeğer ve eşdeğer olmayan örneklerle kabul et.",
           "standardStepId": "PRODUCT-CORE-SCENARIOS",
           "standardTitle": "Çekirdek kullanıcı senaryoları",
           "standardEvidence": "Ana, hata ve dışta bırakma senaryoları yazıldı; beklenen sonuçlar ölçülebilir."
@@ -153,6 +153,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Mobil portre · Time Travel ve bağımsız düşünce çubukları",
+          "technicalTitle": "V1 Mobile · Time Travel ve Mind Bar",
+          "group": "Mobil arayüz",
+          "date": "2026-12-29",
+          "plain": "Geçmişi açılır zaman çizelgesinden inceleme ve düşünceleri ayrı renkli çubuklarda gösterme seçenekleri geliştirildi.",
+          "level": "Ayrı test",
+          "change": "Yeni mobil gezinme, tarih hizası ve çubukların görünümü ayrı test sürümünde yer aldı; masaüstü tasarımı korundu.",
+          "proof": "Yerel sentetik kullanıcı etkileşimleri ve test sitesinde anonim tarayıcı görünümü geçti. Güncel sürümün gerçek telefon üye kabulü açık."
+        },
         {
           "title": "Mobil portre · Görsel akıcılık ve tek düşünce gösterimi",
           "technicalTitle": "V1 Mobile · Görsel kalite kontrolü",
@@ -318,9 +328,9 @@
           "standardEvidence": "Normal, boş, bekleme, hata ve yeniden deneme durumları gösterildi."
         },
         {
-          "phase": "Pilot öncesi",
+          "phase": "Kapsama bağlı",
           "title": "Discover, Circle ve profil ekranları",
-          "summary": "Arama, filtre, davet durumları, gizlilik ve QR geçişlerinde kullanıcıya doğru sonucu göster.",
+          "summary": "Sprint 2 ve sonrası; özel portre pilotu önkoşulu değil. Arama, filtre, davet durumları, gizlilik ve QR geçişlerinde kullanıcıya doğru sonucu göster.",
           "standardStepId": "UI-SECONDARY-FLOWS",
           "standardTitle": "Destekleyici akışlar ve gezinme",
           "standardEvidence": "Alt sayfalar, geri dönüş ve yetkiye göre görünüm doğrulandı."
@@ -641,9 +651,9 @@
           "standardEvidence": "Yazma koşulları, çakışmalar, tekrarlar ve veri bütünlüğü test edildi."
         },
         {
-          "phase": "Pilot öncesi",
+          "phase": "Kapsama bağlı",
           "title": "Circle davet durumları",
-          "summary": "Davet, karşı teklif, kabul, ret ve iptalin yalnız doğru hesaplarca yapılabildiğini kanıtla.",
+          "summary": "Sprint 2 ve sonrası; özel portre pilotu önkoşulu değil. Davet, karşı teklif, kabul, ret ve iptalin yalnız doğru hesaplarca yapılabildiğini kanıtla.",
           "standardStepId": "SERVICE-STATE",
           "standardTitle": "Durum geçişleri ve yan etkiler",
           "standardEvidence": "İzinli ve yasak geçişler, tekrarlı istekler ve dış etkiler doğrulandı."
@@ -1195,6 +1205,16 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-29",
+      "category": "frontend",
+      "state": "done",
+      "title": "Mobil zaman çizelgesi ve ayrı düşünce çubukları test sürümünde",
+      "summary": "Geçmişi açılır panelden inceleme ve renkli düşünce çubukları yeni mobil sunuma bağlandı.",
+      "change": "Gezinme ve düşünce sıralaması yerel sentetik tarayıcıda kontrol edildi; test sitesinin ziyaretçi görünümü doğrulandı.",
+      "proof": "Otomatik kontroller ve ayrı testte anonim tarayıcı kabulü geçti.",
+      "next": "Güncel sürümde fiziksel telefon üye kabulü ve bağımsız inceleme açık."
+    },
+    {
       "date": "2026-12-27",
       "category": "frontend",
       "state": "done",
@@ -1624,5 +1644,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "19:00"
+  "updatedHour": "07:00"
 }
