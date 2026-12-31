@@ -9,7 +9,7 @@
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "urun",
@@ -1003,7 +1003,7 @@
           "id": "shared-staging",
           "title": "Ortak test sürümü",
           "state": "now",
-          "summary": "Ayrı testte temel özel portre ve kurtarma doğrulandı; son mobil giriş ve görsel düzeltmeler için fiziksel cihaz kabulü açık. Davetli pilot henüz açık değil.",
+          "summary": "Birleşik hesap akışı ayrı korumalı testte geçti. Güncel yerel sürüm incelemeye hazır; gerçek mobil cihaz ve son test-site kabulü açık.",
           "technicalTitle": "Shared staging · Ortak ortam kabulü"
         },
         {
@@ -1015,6 +1015,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "E-posta doğrulamalı kayıt · Korumalı kabul",
+          "technicalTitle": "Üyelik ve private Space · Birleşik hesap akışı",
+          "group": "Birleşik kabul",
+          "date": "2026-12-31",
+          "plain": "Yeni kayıt, e-posta doğrulama, özel ilk düşünce ve parola kurtarma ayrı testte doğrulandı.",
+          "level": "Korumalı önizleme",
+          "change": "Kayıttan sonra aynı kişisel alana dönülebildi; ikinci hesabın erişimi engellendi.",
+          "proof": "Korumalı tarayıcı ve ayrı hesap kabulü tamamlandı; asıl test sitesinde yeni sürüm henüz açılmadı."
+        },
         {
           "title": "Özel portre ve parola kurtarma · Gerçek kabul",
           "technicalTitle": "Yönetilen veri kabulü · Özel portre ve kimlik ayrımı",
@@ -1205,6 +1215,16 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-31",
+      "category": "release",
+      "state": "done",
+      "title": "E-posta doğrulamalı üyelik ayrı testte doğrulandı",
+      "summary": "Deneme hesabı kayıt, e-posta doğrulama, özel ilk düşünce ve kurtarma yolculuğunu tamamladı.",
+      "change": "Aynı kişisel alan yeniden açılabildi; hesaplar birbirinin özel içeriğine erişemedi.",
+      "proof": "Korumalı ayrı tarayıcı kabulü ve güvenli test kapanışı doğrulandı.",
+      "next": "Güncel yerel entegrasyonun bağımsız incelemesi ve gerçek cihaz kabulü açık."
+    },
+    {
       "date": "2026-12-29",
       "category": "frontend",
       "state": "done",
@@ -1294,15 +1314,15 @@
       "next": "Üretim ve ortak staging değişmedi."
     },
     {
-      "date": "2026-12-28",
-      "hour": "19:00",
+      "date": "2026-12-31",
+      "hour": "07:00",
       "category": "release",
       "state": "now",
-      "title": "Özel MVP’nin mobil teslim kontrolleri",
-      "summary": "Mobil arayüz düzeltmeleri ayrı testte; gerçek telefon kabulü sürüyor.",
-      "change": "Özel düşünce ekleme ve gün adlandırma ekranlarında metin girişi ile klavye davranışı iyileştiriliyor.",
-      "proof": "Son aday otomatik regresyon ve dar ekran tarayıcı kontrollerinden geçti; fiziksel telefon klavye sonucu henüz doğrulanmadı.",
-      "next": "Gerçek mobil klavye ve görsel kabulü, bağımsız insan incelemesi ve davetli pilot hazırlığı."
+      "title": "Güncel özel MVP’nin son kabulü",
+      "summary": "Kayıt ve ilk kullanımın güncel yerel sürümü incelemeye hazır.",
+      "change": "Ayrı hesap provası ve güncel yerel entegrasyon tamamlandı; test sitesi henüz yeni sürüme geçmedi.",
+      "proof": "Ayrı korumalı tarayıcı kabulü ve güncel adayın yerel regresyonu geçti.",
+      "next": "Bağımsız inceleme, gerçek mobil klavye ve son test-site kabulü; davetli pilot henüz açık değil."
     },
     {
       "date": "2026-12-21",
