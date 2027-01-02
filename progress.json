@@ -3,13 +3,13 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "V30 özel portre MVP’si hazırlanıyor",
+    "title": "Mobil uygulama hazırlığı · özel portre kabulü açık",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
     "startedAt": "2026-12-06T16:57:01.355Z"
   },
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "categories": [
     {
       "id": "urun",
@@ -892,10 +892,10 @@
         },
         {
           "id": "pwa-scope",
-          "title": "PWA kapsamı",
+          "title": "Mobil kurulum ve dağıtım kapsamı",
           "state": "next",
-          "summary": "Telefona kurulumun ve uygulama modunda girişin hangi sürüme ait olduğu netleşecek.",
-          "technicalTitle": "PWA acceptance · Kurulum ve oturum"
+          "summary": "Native My Space hazırlığı sürüyor. Gerçek iOS/Android test, ortak hesap/veri ve imzalı mağaza paketi kabulü açık; PWA ayrı kapsam.",
+          "technicalTitle": "Native / PWA · Kurulum ve mağaza kabulü"
         }
       ],
       "reports": [
@@ -957,8 +957,8 @@
         },
         {
           "phase": "Kapsama bağlı",
-          "title": "PWA kurulum ve oturum",
-          "summary": "PWA ilk yayına alınırsa yükleme, oluşturulan kısayol, güncelleme ve çıkış sonrası özel verinin önbellekte kalmamasını doğrula.",
+          "title": "Native uygulama / PWA kurulum ve oturum",
+          "summary": "Native: imzalı iOS .ipa ve Android .aab, TestFlight ve Android test kanallarında cihaz, oturum, güncelleme ve güvenli çıkışı doğrula. PWA seçilirse tarayıcı kurulumunu ayrı doğrula.",
           "standardStepId": "DEVICE-DISTRIBUTION",
           "standardTitle": "Kurulum, güncelleme ve dağıtım",
           "standardEvidence": "Hedef platformda kurulum/güncelleme doğrulandı; uygulanmazsa gerekçesi yazıldı."
@@ -1655,6 +1655,16 @@
   "strategyNotes": [
     {
       "group": "Strateji",
+      "title": "Mobil geliştirme · PUL → CODE → DATA → BUILD → RELEASE",
+      "summary": "Figma’da ekranları onayla; React Native + Expo ile iOS ve Android uygulamasını geliştir; ortak Supabase verisi ve izinlerini doğrula; imzalı iOS .ipa / Android .aab ile gerçek cihaz ve test kanalı kabulü yap; App Store ve Google Play incelemesinden sonra kontrollü yayınla. Hazırlık, kabul ve yayın farklı aşamalardır."
+    },
+    {
+      "group": "Mimari",
+      "title": "Web ve mobil: ortak hesap, ayrı arayüz",
+      "summary": "Mobil uygulama React Native + Expo; web tanıtım ve paylaşılabilen Space sayfaları mevcut web hostunda. Supabase ortak hesap, veritabanı, görseller ve erişim kurallarını sağlar. Vercel mevcut web hostingidir; AWS Amplify yalnız bir hosting alternatifidir. Apple ve Google uygulama dağıtır, üye verisini barındırmaz."
+    },
+    {
+      "group": "Strateji",
       "title": "Bir iş, bir kullanıcı sonucu",
       "summary": "NWODA’da aday, ortam, beklenen üye davranışı ve kanıt aynı iş kaydında. Yapay zekâ yeni rapor üretmek yerine açık kontrolü kapatmaya çalışır."
     },
@@ -1684,5 +1694,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "19:00"
+  "updatedHour": "03:10"
 }
