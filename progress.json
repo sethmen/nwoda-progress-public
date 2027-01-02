@@ -1656,7 +1656,7 @@
     {
       "group": "Strateji",
       "title": "Mobil geliştirme · PUL → CODE → DATA → BUILD → RELEASE",
-      "summary": "Figma’da ekranları onayla; React Native + Expo ile iOS ve Android uygulamasını geliştir; ortak Supabase verisi ve izinlerini doğrula; imzalı iOS .ipa / Android .aab ile gerçek cihaz ve test kanalı kabulü yap; App Store ve Google Play incelemesinden sonra kontrollü yayınla. Hazırlık, kabul ve yayın farklı aşamalardır."
+      "summary": "Tıklanabilir prototipte ekranları onayla; React Native + Expo ile iOS ve Android uygulamasını VS Code canlı önizlemesinde geliştir; ortak Supabase verisi ve izinlerini doğrula; imzalı iOS .ipa / Android .aab ile gerçek cihaz ve test kanalı kabulü yap; App Store ve Google Play incelemesinden sonra kontrollü yayınla. Hazırlık, kabul ve yayın farklı aşamalardır."
     },
     {
       "group": "Mimari",
