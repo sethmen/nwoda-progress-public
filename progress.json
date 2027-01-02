@@ -3,7 +3,7 @@
   "project": {
     "name": "NWODA",
     "wordmark": "nwoda.",
-    "title": "Mobil uygulama hazırlığı · özel portre kabulü açık",
+    "title": "Mobil geliştirme ortamı hazır · özel portre kabulü açık",
     "scope": "Rawmint App Tracker",
     "lang": "tr",
     "domain": "progress.nwoda.com",
@@ -153,6 +153,16 @@
         }
       ],
       "reports": [
+        {
+          "title": "Mobil web · Sabit üst ve alt gezinme",
+          "technicalTitle": "Mobil web · Kaydırma ve sabit gezinme",
+          "group": "Mobil arayüz",
+          "date": "2027-01-02",
+          "plain": "Kaydırma sırasında üst başlık ve alt menü yerelde sabit kaldı.",
+          "level": "Yerel",
+          "change": "Düzeltme yalnız ayrı web test sürümüne alındı.",
+          "proof": "Üç dar mobil boyutta yerel kontrol ve değişmeyen masaüstü görünümü; fiziksel telefon kabulü açık."
+        },
         {
           "title": "Mobil portre · Time Travel ve bağımsız düşünce çubukları",
           "technicalTitle": "V1 Mobile · Time Travel ve Mind Bar",
@@ -1225,6 +1235,16 @@
   ],
   "timeline": [
     {
+      "date": "2027-01-02",
+      "category": "frontend",
+      "state": "done",
+      "title": "Mobil web gezinme düzeltmesi yerelde doğrulandı",
+      "summary": "Kaydırmada üst başlık ve alt menü sabit kaldı.",
+      "change": "Düzeltme ayrı web test sürümüne alındı; mevcut masaüstü görünümü korundu.",
+      "proof": "Üç mobil boyutta yerel tarayıcı kontrolü geçti; gerçek telefon üye akışı henüz doğrulanmadı.",
+      "next": "Fiziksel telefon kontrolü ve güncel adayın birleşik kabulü."
+    },
+    {
       "date": "2027-01-01",
       "category": "release",
       "state": "done",
@@ -1694,5 +1714,5 @@
       "summary": "Onaylı görsel kararları PUL’da sabitliyor, CODE’da çalışan arayüzü kuruyor, DATA’da kalıcılık, hesap ayrımı ve geri dönüşü ayrı doğruluyoruz. Üç kabul birbirine karışmaz."
     }
   ],
-  "updatedHour": "03:10"
+  "updatedHour": "19:00"
 }
